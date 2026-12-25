@@ -89,9 +89,19 @@ jobs:
               raise SystemExit(0)
           data = json.loads(report.read_text())
           body = (data.get("channels") or {}).get("body") or {}
+          installed = data.get("installed") or {}
           diff = body.get("state_diff") or {}
           keys = [k for k in ("curver64", "client_version", "client_version_init") if k in diff]
-          if not keys:
+          remote_init = body.get("client_version_init")
+          installed_init = installed.get("app_ver")
+          remote_curver = body.get("curver64")
+          installed_curver = installed.get("curver64")
+          is_new = bool(keys)
+          if remote_init and installed_init and str(remote_init) != str(installed_init):
+              is_new = True
+          if remote_curver and installed_curver and str(remote_curver) != str(installed_curver):
+              is_new = True
+          if not is_new:
               print("no game version change")
               raise SystemExit(0)
 
