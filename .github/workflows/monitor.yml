@@ -131,6 +131,11 @@ jobs:
           print(f"release {tag}")
           PY
 
+          if [ ! -f release-tag.txt ]; then
+            echo "no game version change"
+            exit 0
+          fi
+
           TAG="$(cat release-tag.txt)"
           if gh release view "$TAG" >/dev/null 2>&1; then
             echo "release $TAG already exists"
