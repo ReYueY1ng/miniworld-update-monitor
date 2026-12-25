@@ -1,0 +1,16 @@
+{
+  "selected": {
+    "name": "version2_1.62",
+    "md5": "58bf0adc82682853",
+    "source": "configIndex",
+    "path": "hotfix/version2_1.62.lua",
+    "size": 90424
+  },
+  "config_index_version2": {
+    "version2_1.61": "7114d3b8b9250154",
+    "version2_1.62": "58bf0adc82682853",
+    "version2_1.63": "77f4063283a46ea6"
+  },
+  "fallback": "82553c3f84ce75e6",
+  "version_patch": []
+}

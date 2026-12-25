@@ -1,0 +1,118 @@
+ {
+  list = {
+    {
+      type = 'map_trigger_cnt',
+      value = 1,
+      name = '逻辑能手',
+      desc = '上传带触发器的地图1张',
+    },
+    {
+      type = 'map_shop_cnt',
+      value = 1,
+      name = '商业能手',
+      desc = '商品的地图超过1张',
+    },
+    {
+      type = 'map_resource_cnt',
+      value = 1,
+      name = '创意工匠',
+      desc = '上架资源类型商品1个',
+    },
+    {
+      type = 'map_creattime_cnt',
+      value = 50,
+      name = '创作能手',
+      desc = '累计创作超过50小时',
+    },
+    {
+      type = 'map_creattime_cnt',
+      value = 500,
+      name = '时间大师',
+      desc = '累计创作超过500小时',
+    },
+    {
+      type = 'map_new_id_cnt',
+      value = 10,
+      name = '量产能手',
+      desc = '累计发布10张地图',
+    },
+    {
+      type = 'map_new_id_cnt',
+      value = 50,
+      name = '量产老牛',
+      desc = '累计发布50张地图',
+    },
+    {
+      type = 'map_updata_cnt',
+      value = 20,
+      name = '迭代能手',
+      desc = '累计更新地图20次',
+    },
+    {
+      type = 'map_updata_cnt',
+      value = 200,
+      name = '迭代高手',
+      desc = '累计更新地图200次',
+    },
+    {
+      type = 'map_uin_active30',
+      value = 15,
+      desc = '1个月内有15天登录',
+      name = '活跃创作',
+    },
+    {
+      type = 'map_uin_active90',
+      value = 50,
+      name = '创作不停歇',
+      desc = '3个月内有50天登录',
+    },
+    {
+      type = 'map_play_cnt1000',
+      value = 1,
+      name = '小有人气',
+      desc = '有超过1000次游玩次数的地图',
+    },
+    {
+      type = 'map_play_cnt100000',
+      value = 1,
+      name = '人气创作者',
+      desc = '有超过100000次游玩次数的地图',
+    },
+    {
+      type = 'map_like_cnt100',
+      value = 1,
+      name = '大众好评',
+      desc = '有点赞数超过100的地图',
+    },
+    {
+      type = 'map_like_cnt10000',
+      value = 1,
+      name = '好评如潮',
+      desc = '有点赞数超过10000的地图',
+    },
+    {
+      type = 'map_comment_cnt100',
+      value = 1,
+      name = '小有议论',
+      desc = '有评论超过100次数的地图',
+    },
+    {
+      type = 'map_comment_cnt10000',
+      value = 1,
+      name = '热议纷纷',
+      desc = '有评论超过10000次数的地图',
+    },
+    {
+      type = 'map_fav_cnt100',
+      value = 1,
+      name = '潜质宝藏',
+      desc = '有收藏超过100次数的地图',
+    },
+    {
+      type = 'map_fav_cnt10000',
+      value = 1,
+      name = '宝藏创作者',
+      desc = '有收藏超过10000次数的地图',
+    },
+  },
+}

@@ -1,0 +1,101 @@
+{
+  "version": "1.62.0",
+  "app_ver": 81408,
+  "curver64": "3.2.6.8",
+  "launcher_dlls": {
+    "libengine.dll": {
+      "size": 25029120,
+      "md5": "464e70609b7abb7352abfe58558a9bfc"
+    },
+    "libiworld.dll": {
+      "size": 29562368,
+      "md5": "35c54f3057712d1769568b087abfa85d"
+    },
+    "liblua.dll": {
+      "size": 146816,
+      "md5": "c384850a053484cdd55dc8f3055167cb"
+    },
+    "libmini2d.dll": {
+      "size": 4510720,
+      "md5": "3530caba8f3735cd31f54cfdb9c9dd00"
+    },
+    "libminibaseengine.dll": {
+      "size": 10275840,
+      "md5": "aa56ee95518affff383829f47dbfbdd0"
+    },
+    "libminibasegame.dll": {
+      "size": 1847296,
+      "md5": "9ee22b2cdab8267c8f6a555d546c4168"
+    },
+    "libminiblock.dll": {
+      "size": 2009088,
+      "md5": "9c281260f4893f247a458ca446b8318a"
+    },
+    "libminiplugins.dll": {
+      "size": 302592,
+      "md5": "8d4ddb605f6ff0d96c87e7abac1007cb"
+    },
+    "libpluginruntime.dll": {
+      "size": 105344,
+      "md5": "723cae716f9e55bde22dd4b0c3106d9b"
+    },
+    "libsandboxengine.dll": {
+      "size": 17155072,
+      "md5": "9239e560c06d4641a184fced89ff237d"
+    },
+    "libsandboxenginedriver.dll": {
+      "size": 7579136,
+      "md5": "a747622a84ff2e08770a55d854bab2e4"
+    },
+    "libsandboxgame.dll": {
+      "size": 73585152,
+      "md5": "6890bad8b1f7f19f68c8db2c8e9330b2"
+    },
+    "libshaderlibrary.dll": {
+      "size": 41856,
+      "md5": "26b9b3bb415ae92792ef1989cecd5347"
+    },
+    "libsystemlib.dll": {
+      "size": 86856,
+      "md5": "084f0f5e154b658aad6247543ac1bcf5"
+    },
+    "libtolua.dll": {
+      "size": 71168,
+      "md5": "cca6c4f1dc328f6390634558c10fdbd7"
+    },
+    "lua51.dll": {
+      "size": 322432,
+      "md5": "5660d237dfbcc6b938fc9e76fd2dedb8"
+    },
+    "luajit.dll": {
+      "size": 311808,
+      "md5": "32ee30b288e78846772dca3e43eea4e8"
+    },
+    "luajit.exe": {
+      "size": 624640,
+      "md5": "22401af80d165f3f5a458b3c554fd0a0"
+    }
+  },
+  "pkg_assets": {
+    "common_res": {
+      "ver": 175924,
+      "size": 976592276
+    },
+    "core_res": {
+      "ver": 175924,
+      "size": 294257126
+    },
+    "dx_res": {
+      "ver": 175924,
+      "size": 237380910
+    },
+    "game_script": {
+      "ver": 175924,
+      "size": 35907414
+    },
+    "game_script32": {
+      "ver": 175924,
+      "size": 35849306
+    }
+  }
+}

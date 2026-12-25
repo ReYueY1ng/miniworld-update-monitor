@@ -1,0 +1,7 @@
+state.local.json
+state.local.json.tmp
+__pycache__/
+*.pyc
+report.json
+downloads/config/configIndex.*
+downloads/config/_speed_zip_.*

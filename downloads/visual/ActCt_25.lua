@@ -1,0 +1,72 @@
+{
+  template = {
+    {
+      id = 'ActCt_25',
+      act_ctrl = {
+        switch = 1,
+        startTime = 1707062400000,
+        endTime = 1708185600000,
+        version_min = '1.33.0',
+      },
+      tips_text = '春节期间这些地图都举办了大型活动，放送多种福利，选择你感兴趣的地图，快去参加吧！',
+      normal_mapid_list = {
+        {
+          mapid = '23670836025262',
+          mapName = '决战比比东',
+          mapDesc = '决战比比东在新春期间会有大量活动进行，超多福利放送！',
+          isEnable = false,
+          start_time = 1707062400000,
+          end_time = 1707235200000,
+          imgUrl = 'https://image.mini1.cn/d/20240205/dd676d1ffbc9653dff2f542bf9c060b7.png',
+        },
+        {
+          mapid = '34606343868130',
+          mapName = '砍树修仙',
+          mapDesc = '踏入仙侠世界，吃丹修真！',
+          isEnable = true,
+          start_time = 1707163200000,
+          end_time = 1707494400000,
+          imgUrl = 'https://image.mini1.cn/d/20240205/e109f7d1b1a789fba9168d0dc9fc9378.png',
+        },
+        {
+          mapid = '81437654777785',
+          mapName = '刀剑封魔录',
+          mapDesc = '你要成为剑帝还是刀神?刀剑春节狂欢活动开启!',
+          isEnable = true,
+          start_time = 1707580800000,
+          end_time = 1707753600000,
+          imgUrl = 'https://image.mini1.cn/d/20240205/d306b86b68ed3c652c863ab4ed790f7d.png',
+        },
+        {
+          mapid = '3519023686522',
+          mapName = '双生武魂',
+          mapDesc = '龙翔九州无敌路，何须再借背带裤！新年活动火热开启',
+          isEnable = true,
+          start_time = 1707840000000,
+          end_time = 1707926400000,
+          imgUrl = 'https://image.mini1.cn/d/20240205/9cee97e9c0781929ec5ca5ae9928479a.png',
+        },
+        {
+          mapid = '19838454245067',
+          mapName = '神奇宝贝',
+          mapDesc = '神奇宝贝养神宠，上线领取龙年限定宠物',
+          isEnable = true,
+          start_time = 1708012800000,
+          end_time = 1708185600000,
+          imgUrl = 'https://image.mini1.cn/d/20240205/780c2fe3708f6ae53e898fb075df0b52.png',
+        },
+      },
+      studio_mapid_list = {
+        {
+          mapid = '24109044634238',
+          mapName = '追踪球',
+          mapDesc = '不同于以往对战玩法的全新力作，用各种武器击打中快速飞行的球，生存到最后获得胜利！',
+          isEnable = true,
+          start_time = 1707062400000,
+          end_time = 1708185600000,
+          imgUrl = 'https://image.mini1.cn/d/20240205/88d515a770125edd7a008f9a950c8cb7.png',
+        },
+      },
+    },
+  },
+}

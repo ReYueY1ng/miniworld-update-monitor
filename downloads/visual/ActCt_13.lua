@@ -1,0 +1,140 @@
+{
+  template = {
+    {
+      id = 'ActCt_13_30',
+      act_ctrl = {
+        switch = 1,
+        version_min = '1.62.0',
+        startTime = 1798041600000,
+        endTime = 1798991999000,
+      },
+      btn_cfg = {
+        isOpen = 1,
+        btn_pos = 2,
+        btn_name = '立即前往',
+        btn_color = 2,
+        jump = '100054',
+      },
+    },
+    {
+      id = 'ActCt_13_29',
+      act_ctrl = {
+        switch = 1,
+        version_min = '1.62.0',
+        startTime = 1798128000000,
+        endTime = 1798991999000,
+      },
+      btn_cfg = {
+        isOpen = 1,
+        btn_pos = 2,
+        btn_name = '立即前往',
+        btn_color = 2,
+        jump = '100053',
+      },
+    },
+    {
+      id = 'ActCt_13_28',
+      act_ctrl = {
+        switch = 1,
+        apiids_no = '7,6,97,58,2,121,100,101,121,122,109,199,399,123,124,110,127,126,125,102,410,112,113,128,402,129,116,117,118,114,119,130,131,132',
+        startTime = 1797415254000,
+        endTime = 1830268799000,
+      },
+      btn_cfg = {
+        isOpen = 1,
+        btn_pos = 2,
+        btn_name = '立即抢购',
+        btn_color = 2,
+        jump = '99',
+        param1 = 'https://b23.tv/g3s5xW7?openBrowser=1',
+      },
+    },
+    {
+      id = 'ActCt_13_25',
+      act_ctrl = {
+        switch = 1,
+        version_min = '1.60.0',
+        apiids = '999,1,45',
+        startTime = 1792739628000,
+        endTime = 1824825599000,
+      },
+      btn_cfg = {
+        isOpen = 1,
+        btn_pos = 2,
+        btn_name = '立即前往',
+        btn_color = 2,
+        jump = '100075',
+      },
+    },
+    {
+      id = 'ActCt_13_22',
+      act_ctrl = {
+        switch = 1,
+        apiids_no = '7,6,97,58,2,121',
+        startTime = 1786506494000,
+        endTime = 1830182400000,
+      },
+      btn_cfg = {
+        isOpen = 1,
+        btn_pos = 4,
+        btn_name = '前往购买',
+        btn_color = 2,
+        jump = '99',
+        param1 = 'https://v.douyin.com/TPXGRYsz_-M/?openBrowser=1',
+        custom_pos = '850,600',
+      },
+    },
+    {
+      id = 'ActCt_13_21',
+      act_ctrl = {
+        switch = 1,
+        apiids_no = '7,6,97,58,100,101,121,122,109,199,399,123,124,110,127,126,125,102,410,112,113,128,402,129,116,117,118,114,119,130,131,132,61,7',
+        startTime = 1785124137000,
+        endTime = 1824876271000,
+      },
+      btn_cfg = {
+        isOpen = 1,
+        btn_pos = 4,
+        btn_name = '前往订购',
+        btn_color = 2,
+        jump = '99',
+        param1 = 's4_https://h5.mini1.cn/act/c5m/ys-pre-aggregation/?portrait=1&openBrowser=3&portrait=1',
+        custom_pos = '850,600',
+      },
+    },
+    {
+      id = 'ActCt_13_17',
+      act_ctrl = {
+        switch = 1,
+        version_min = '1.58.0',
+        startTime = 1781661600000,
+        endTime = 1800460799000,
+      },
+      btn_cfg = {
+        isOpen = 1,
+        btn_pos = 4,
+        btn_name = '立即前往',
+        btn_color = 2,
+        jump = '100057',
+        custom_pos = '835,600',
+      },
+    },
+    {
+      id = 'ActCt_13_1',
+      act_ctrl = {
+        switch = 1,
+        version_min = '1.30.0',
+        apiids_no = '9999,2,5,7,12,36,121',
+        startTime = 1704038400000,
+        endTime = 1890662400000,
+      },
+      btn_cfg = {
+        btn_pos = 2,
+        btn_name = '立即参加',
+        btn_color = 2,
+        jump = '43',
+        isOpen = 1,
+      },
+    },
+  },
+}

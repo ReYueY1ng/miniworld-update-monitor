@@ -1,0 +1,320 @@
+ {
+  cfg = {
+    rule = '日月当空——武则天系列皮肤限时登场  \n1. 活动时间：2026年2月6日10点至2026年7月6日24点  \n2. 活动介绍：  \n（1）消耗10迷你币即可购买幸运烟花×1，同时获赠凰命印×1  \n（2）每消耗凰命印×6可以进行1次抽奖，抽奖有概率可以获得日月之辉、迷你豆  \n（3）消耗300点日月之辉，可以进行一次日月之辉祈愿，可以获得武则天系列奖励，该祈愿获得的奖励不会重复  \n（4）每次消耗日月之辉进行抽奖之后，可以获得额外的日月之辉奖励  \n（5）抽取得到【凰权神授 武则天】之后，将会直接获得所有日月之辉抽奖当中未获得的所有奖励  \n（6）集齐日月当空系列所有皮肤之后，可以领取个人中心背景-【日月当空】、动态头像框-【凤印山河】、心情框-【女帝赐福】、聊天气泡-【佛凰一体】、播报-【日月同辉】  \n3. 凰命印抽奖概率公示：  \n（1）日月之辉：87.6%  \n（2）迷你豆：12.4%  \n4. 日月之辉抽奖概率公示：  \n以下概率为未获得任何奖励时的概率，已抽中的奖励将不会重复获得  \n（1）皮肤：10%  \n（2）武器：4.8%  \n（3）动作-【平身】：85.2%  \n5. 凰命印与日月之辉将在活动结束后失效，请在活动期间内及时使用  \n6. 活动最终解释权归迷你世界官方所有',
+    aid = '1000',
+    ctrl_cfg = {
+      switch = 1,
+      startTime = 1770308082000,
+      endTime = 1783353599000,
+      version_min = '1.53.0',
+      version_max = '1.99.0',
+    },
+    comm_lottery_cfg = {
+      coin_id = 10074,
+      cost_1 = 6,
+      cost_10 = 60,
+      cost = {
+        {
+          id = 10002,
+          num = 10,
+        },
+      },
+      rewards = {
+        {
+          id = 12754,
+          num = 1,
+        },
+        {
+          id = 10074,
+          num = 1,
+        },
+      },
+      pool = {
+        {
+          idx = 1,
+          weight = 100,
+          item_id = 10076,
+          item_num = 1,
+        },
+        {
+          idx = 2,
+          weight = 50,
+          item_id = 10076,
+          item_num = 2,
+        },
+        {
+          idx = 3,
+          weight = 50,
+          item_id = 10076,
+          item_num = 5,
+        },
+        {
+          idx = 4,
+          weight = 35,
+          item_id = 10076,
+          item_num = 10,
+        },
+        {
+          idx = 5,
+          weight = 8,
+          item_id = 10076,
+          item_num = 20,
+        },
+        {
+          idx = 6,
+          weight = 45,
+          item_id = 10000,
+          item_num = 68,
+        },
+        {
+          idx = 7,
+          weight = 20,
+          item_id = 10000,
+          item_num = 128,
+        },
+        {
+          idx = 8,
+          weight = 10,
+          item_id = 10000,
+          item_num = 168,
+        },
+      },
+    },
+    spec_lottery_cfg = {
+      coin_id = 10076,
+      cost_1 = 300,
+      gift_cfg = {
+        {
+          round = 0,
+          num_l = 270,
+          num_r = 270,
+        },
+        {
+          round = 1,
+          num_l = 230,
+          num_r = 250,
+        },
+        {
+          round = 2,
+          num_l = 230,
+          num_r = 250,
+        },
+        {
+          round = 3,
+          num_l = 230,
+          num_r = 250,
+        },
+        {
+          round = 4,
+          num_l = 230,
+          num_r = 250,
+        },
+        {
+          round = 5,
+          num_l = 200,
+          num_r = 220,
+        },
+        {
+          round = 6,
+          num_l = 140,
+          num_r = 160,
+        },
+        {
+          round = 7,
+          num_l = 140,
+          num_r = 160,
+        },
+        {
+          round = 8,
+          num_l = 0,
+          num_r = 40,
+        },
+        {
+          round = 9,
+          num_l = 0,
+          num_r = 0,
+        },
+      },
+      pool = {
+        {
+          idx = 1,
+          weight = 20000,
+          item_id = 27433,
+          item_num = 1,
+          is_unit = 1,
+          is_end_bonus_cond = 1,
+          classic_id = 1,
+        },
+        {
+          idx = 2,
+          weight = 3000,
+          item_id = 27432,
+          item_num = 1,
+          is_unit = 1,
+          is_end_bonus_cond = 1,
+          classic_id = 2,
+        },
+        {
+          idx = 3,
+          weight = 500,
+          item_id = 27431,
+          item_num = 1,
+          is_unit = 1,
+          is_end_bonus_cond = 1,
+          classic_id = 3,
+        },
+        {
+          idx = 4,
+          weight = 50,
+          item_id = 27430,
+          item_num = 1,
+          is_special = 1,
+          is_end_bonus_cond = 1,
+          name = '天命女帝',
+        },
+        {
+          idx = 5,
+          weight = 1,
+          item_id = 27429,
+          item_num = 1,
+          is_special = 1,
+          is_final = 1,
+          is_end_bonus_cond = 1,
+          name = '凰权神授',
+        },
+        {
+          idx = 6,
+          weight = 300,
+          item_id = 82277,
+          item_num = 1,
+          show_icon_name = 'icon_82277',
+        },
+        {
+          idx = 7,
+          weight = 10000,
+          item_id = 82275,
+          item_num = 1,
+          show_icon_name = 'icon_82275',
+        },
+        {
+          idx = 8,
+          weight = 1000,
+          item_id = 82276,
+          item_num = 1,
+          show_icon_name = 'icon_82276',
+        },
+        {
+          idx = 9,
+          weight = 200000,
+          item_id = 97956,
+          item_num = 1,
+          show_icon_name = 'icon_97956',
+        },
+      },
+      end_bonus = {
+        {
+          id = 101821,
+          num = 1,
+          showBg = 1,
+        },
+        {
+          id = 33267,
+          num = 1,
+          showBg = 1,
+        },
+        {
+          id = 99817,
+          num = 1,
+          showBg = 1,
+        },
+        {
+          id = 86016,
+          num = 1,
+          showBg = 1,
+        },
+        {
+          id = 90017,
+          num = 1,
+          showBg = 1,
+        },
+      },
+    },
+    preview_rewardList = {
+      {
+        idx = 1,
+        id = 27429,
+        num = 1,
+      },
+      {
+        idx = 2,
+        id = 27430,
+        num = 1,
+      },
+      {
+        idx = 3,
+        id = 27431,
+        num = 1,
+      },
+      {
+        idx = 4,
+        id = 27432,
+        num = 1,
+      },
+      {
+        idx = 5,
+        id = 27433,
+        num = 1,
+      },
+      {
+        idx = 6,
+        id = 82275,
+        num = 1,
+      },
+      {
+        idx = 7,
+        id = 82276,
+        num = 1,
+      },
+      {
+        idx = 8,
+        id = 82277,
+        num = 1,
+      },
+      {
+        idx = 9,
+        id = 97956,
+        num = 1,
+      },
+      {
+        idx = 10,
+        id = 101821,
+        num = 1,
+      },
+      {
+        idx = 11,
+        id = 33267,
+        num = 1,
+      },
+      {
+        idx = 12,
+        id = 99817,
+        num = 1,
+      },
+      {
+        idx = 13,
+        id = 86016,
+        num = 1,
+      },
+      {
+        idx = 14,
+        id = 90017,
+        num = 1,
+      },
+    },
+    com_cfg = {
+      pre_anim_skinId = 547,
+      final_tips = '恭喜！您抽到了皮肤【凰权神授 武则天】，立即获得其它全部奖励',
+      collect_tips = '集齐日月当空全部武则天角色([color=#85ffae]%d/%d[/color])可领取',
+    },
+  },
+}

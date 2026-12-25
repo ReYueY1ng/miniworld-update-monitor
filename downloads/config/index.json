@@ -1,0 +1,479 @@
+{
+  "cdn": "https://operate2cdn.mini1.cn/ma",
+  "subdir": "config",
+  "file_count": 94,
+  "unique_md5": 93,
+  "total_bytes": 26134027,
+  "files": {
+    "7k7k": {
+      "md5": "fb936bb06f8ebb65",
+      "path": "config/7k7k.lua",
+      "size": 1218
+    },
+    "HomeAnimalDef_xls": {
+      "md5": "40ca905611836335",
+      "path": "config/HomeAnimalDef_xls.lua",
+      "size": 2534
+    },
+    "HomeBuildDef_xls": {
+      "md5": "5e6c487a97437a46",
+      "path": "config/HomeBuildDef_xls.lua",
+      "size": 663
+    },
+    "HomeConstantDef_xls": {
+      "md5": "a387870a148b5db3",
+      "path": "config/HomeConstantDef_xls.lua",
+      "size": 734
+    },
+    "HomeCraftDef_xls": {
+      "md5": "c0026c332702edae",
+      "path": "config/HomeCraftDef_xls.lua",
+      "size": 55702
+    },
+    "HomeCropsChangeDef_xls": {
+      "md5": "4eaad0422f3c6556",
+      "path": "config/HomeCropsChangeDef_xls.lua",
+      "size": 46
+    },
+    "HomeCropsDef_xls": {
+      "md5": "4cb5746d78a65949",
+      "path": "config/HomeCropsDef_xls.lua",
+      "size": 17708
+    },
+    "HomeDrawDef_xls": {
+      "md5": "9cca57cda4da1750",
+      "path": "config/HomeDrawDef_xls.lua",
+      "size": 3570
+    },
+    "HomeFarmDef_xls": {
+      "md5": "e8a8e0b370d017dd",
+      "path": "config/HomeFarmDef_xls.lua",
+      "size": 3791
+    },
+    "HomeFoolQualityDef_xls": {
+      "md5": "c960062be8311262",
+      "path": "config/HomeFoolQualityDef_xls.lua",
+      "size": 74742
+    },
+    "HomeItemDef_xls": {
+      "md5": "deb3d02e9375987c",
+      "path": "config/HomeItemDef_xls.lua",
+      "size": 887429
+    },
+    "HomeItemUnlockAwardDef_xls": {
+      "md5": "b045d78e1faa4dfd",
+      "path": "config/HomeItemUnlockAwardDef_xls.lua",
+      "size": 1593
+    },
+    "HomeItemUnlockDef_xls": {
+      "md5": "aa170d52c5a0a53f",
+      "path": "config/HomeItemUnlockDef_xls.lua",
+      "size": 59480
+    },
+    "HomeLvDef_xls": {
+      "md5": "f52f37646d19820d",
+      "path": "config/HomeLvDef_xls.lua",
+      "size": 2707
+    },
+    "HomeMysticalDef_xls": {
+      "md5": "48c941a7f2499095",
+      "path": "config/HomeMysticalDef_xls.lua",
+      "size": 229
+    },
+    "HomePackDef_xls": {
+      "md5": "eeeb55b1ba2b5224",
+      "path": "config/HomePackDef_xls.lua",
+      "size": 114693
+    },
+    "HomePrayOpenDef_xls": {
+      "md5": "97ef946bcec82c68",
+      "path": "config/HomePrayOpenDef_xls.lua",
+      "size": 79
+    },
+    "HomePrayTypeDef_xls": {
+      "md5": "4355140cd76d353d",
+      "path": "config/HomePrayTypeDef_xls.lua",
+      "size": 1136
+    },
+    "HomeRanchDef_xls": {
+      "md5": "a7c6e9b773ab80a3",
+      "path": "config/HomeRanchDef_xls.lua",
+      "size": 606
+    },
+    "HomeTaskDef_xls": {
+      "md5": "c035fe3550952587",
+      "path": "config/HomeTaskDef_xls.lua",
+      "size": 462420
+    },
+    "HomeTaskDifficultRateDef_xls": {
+      "md5": "538d8ed2bb636e41",
+      "path": "config/HomeTaskDifficultRateDef_xls.lua",
+      "size": 546
+    },
+    "HomeTraderDef_xls": {
+      "md5": "0b62e1e531846922",
+      "path": "config/HomeTraderDef_xls.lua",
+      "size": 170433
+    },
+    "PetDef_xls": {
+      "md5": "32122320c2129e93",
+      "path": "config/PetDef_xls.lua",
+      "size": 545125
+    },
+    "PetEventDef_xls": {
+      "md5": "f1f0b3497051e94c",
+      "path": "config/PetEventDef_xls.lua",
+      "size": 8260
+    },
+    "PetEventPackDef_xls": {
+      "md5": "479884e258d0df9f",
+      "path": "config/PetEventPackDef_xls.lua",
+      "size": 1705
+    },
+    "PetExploreDef_xls": {
+      "md5": "934670926627d151",
+      "path": "config/PetExploreDef_xls.lua",
+      "size": 6864
+    },
+    "PetNumDef_xls": {
+      "md5": "4d63a3499fbe49ef",
+      "path": "config/PetNumDef_xls.lua",
+      "size": 51
+    },
+    "PetSkillDef_xls": {
+      "md5": "5f9b80c3ff6169ed",
+      "path": "config/PetSkillDef_xls.lua",
+      "size": 4163
+    },
+    "PetSkillPackDef_xls": {
+      "md5": "004b77eeae32b915",
+      "path": "config/PetSkillPackDef_xls.lua",
+      "size": 30133
+    },
+    "advert_config": {
+      "md5": "d2101ecc5c0749c2",
+      "path": "config/advert_config.lua",
+      "size": 148165
+    },
+    "avatar3d_all_inc_config": {
+      "md5": "45ed100c45d8f364",
+      "path": "config/avatar3d_all_inc_config.lua",
+      "size": 722
+    },
+    "avatar3d_part_config": {
+      "md5": "5ad3d183da5f969c",
+      "path": "config/avatar3d_part_config.lua",
+      "size": 180516
+    },
+    "back_config": {
+      "md5": "aa84e407412c2731",
+      "path": "config/back_config.lua",
+      "size": 4578
+    },
+    "battle_pass": {
+      "md5": "ad97d2841b672ad5",
+      "path": "config/battle_pass.lua",
+      "size": 32466
+    },
+    "battle_pass2": {
+      "md5": "450f5e7f25ead0a9",
+      "path": "config/battle_pass2.lua",
+      "size": 496273
+    },
+    "birthday": {
+      "md5": "045b75285b369595",
+      "path": "config/birthday.lua",
+      "size": 3416
+    },
+    "black_tools": {
+      "md5": "d1ca165a84e13734",
+      "path": "config/black_tools.lua",
+      "size": 5247
+    },
+    "business_advert_config": {
+      "md5": "9e2311ebf5be4995",
+      "path": "config/business_advert_config.lua",
+      "size": 6958
+    },
+    "business_def": {
+      "md5": "9af8af21d75adf4f",
+      "path": "config/business_def.lua",
+      "size": 13888
+    },
+    "business_general_config": {
+      "md5": "b4f272d5f69048e7",
+      "path": "config/business_general_config.lua",
+      "size": 535569
+    },
+    "business_item_list": {
+      "md5": "d78fbec6fa9e8afd",
+      "path": "config/business_item_list.lua",
+      "size": 3358381
+    },
+    "business_mall_config": {
+      "md5": "9599bcd681fa02a0",
+      "path": "config/business_mall_config.lua",
+      "size": 921633
+    },
+    "business_painting": {
+      "md5": "eb254c68347e9956",
+      "path": "config/business_painting.lua",
+      "size": 1778686
+    },
+    "business_welfare_config": {
+      "md5": "5fce15fe35951b27",
+      "path": "config/business_welfare_config.lua",
+      "size": 1419582
+    },
+    "cloud_server": {
+      "md5": "93fa4dc9f26c7fa1",
+      "path": "config/cloud_server.lua",
+      "size": 8886
+    },
+    "concert": {
+      "md5": "e7983534ba7165b8",
+      "path": "config/concert.lua",
+      "size": 2230
+    },
+    "cooperation": {
+      "md5": "69101820928f43bd",
+      "path": "config/cooperation.lua",
+      "size": 6
+    },
+    "creator_data_config": {
+      "md5": "a57ec3df5c401cd5",
+      "path": "config/creator_data_config.lua",
+      "size": 1588
+    },
+    "fine_advert_config": {
+      "md5": "61293bcb053759c6",
+      "path": "config/fine_advert_config.lua",
+      "size": 676696
+    },
+    "fqa": {
+      "md5": "3cb01a31546e026c",
+      "path": "config/fqa.lua",
+      "size": 10153
+    },
+    "garden": {
+      "md5": "a958f1a30bde7e49",
+      "path": "config/garden.lua",
+      "size": 109602
+    },
+    "gift_config": {
+      "md5": "5c4229cd9b90442f",
+      "path": "config/gift_config.lua",
+      "size": 50889
+    },
+    "goods_config_app": {
+      "md5": "16b45d2ca911a5cd",
+      "path": "config/goods_config_app.lua",
+      "size": 118123
+    },
+    "homepage": {
+      "md5": "9ae26564a2f79b02",
+      "path": "config/homepage.lua",
+      "size": 19589
+    },
+    "loading_notice": {
+      "md5": "055524e8a3618ce3",
+      "path": "config/loading_notice.lua",
+      "size": 5
+    },
+    "ma_apiid1": {
+      "md5": "b636c2583457c4dd",
+      "path": "config/ma_apiid1.lua",
+      "size": 7583
+    },
+    "ma_config": {
+      "md5": "db8b115a7ee858b7",
+      "path": "config/ma_config.lua",
+      "size": 142365
+    },
+    "manor_config": {
+      "md5": "85e0f6eb40f60881",
+      "path": "config/manor_config.lua",
+      "size": 5723
+    },
+    "map_topic": {
+      "md5": "b7c5072ef0c076ec",
+      "path": "config/map_topic.lua",
+      "size": 166663
+    },
+    "mini_studio": {
+      "md5": "8b13091038c2d04d",
+      "path": "config/mini_studio.lua",
+      "size": 27469
+    },
+    "minidian_config": {
+      "md5": "73b50e881412a482",
+      "path": "config/minidian_config.lua",
+      "size": 131343
+    },
+    "minidian_lottery": {
+      "md5": "4b7fbdc2129eb0a8",
+      "path": "config/minidian_lottery.lua",
+      "size": 112759
+    },
+    "mission": {
+      "md5": "1744d051f6efc268",
+      "path": "config/mission.lua",
+      "size": 176036
+    },
+    "msgcenter_channel": {
+      "md5": "7e0fdf44bb9915ea",
+      "path": "config/msgcenter_channel.lua",
+      "size": 614
+    },
+    "player_report": {
+      "md5": "283ea2a75b488987",
+      "path": "config/player_report.lua",
+      "size": 71651
+    },
+    "plugin": {
+      "md5": "4c1bbbad07f8c2f5",
+      "path": "config/plugin.lua",
+      "size": 8873
+    },
+    "qq_blue": {
+      "md5": "b62473759e8fdafd",
+      "path": "config/qq_blue.lua",
+      "size": 3706
+    },
+    "qq_member": {
+      "md5": "24511f7bc52a47e4",
+      "path": "config/qq_member.lua",
+      "size": 855
+    },
+    "qq_yellow": {
+      "md5": "e04361d456591ce2",
+      "path": "config/qq_yellow.lua",
+      "size": 3725
+    },
+    "res_shop_topic": {
+      "md5": "1681e129221f1034",
+      "path": "config/res_shop_topic.lua",
+      "size": 504229
+    },
+    "role_skill_config": {
+      "md5": "da5a05b301322260",
+      "path": "config/role_skill_config.lua",
+      "size": 24549
+    },
+    "room_topic": {
+      "md5": "655a2bf18d2e7fe2",
+      "path": "config/room_topic.lua",
+      "size": 4410
+    },
+    "rotate_config": {
+      "md5": "8935642b7c490537",
+      "path": "config/rotate_config.lua",
+      "size": 7304
+    },
+    "server_filter": {
+      "md5": "76f253ac860bc41b",
+      "path": "config/server_filter.lua",
+      "size": 104058
+    },
+    "server_filter_3": {
+      "md5": "426778796eadb81d",
+      "path": "config/server_filter_3.lua",
+      "size": 8
+    },
+    "shop_config": {
+      "md5": "72a417071a58a864",
+      "path": "config/shop_config.lua",
+      "size": 399414
+    },
+    "shop_config2": {
+      "md5": "f710cb6cfb6b9224",
+      "path": "config/shop_config2.lua",
+      "size": 122519
+    },
+    "shop_config_app": {
+      "md5": "073f79f7c86d16ff",
+      "path": "config/shop_config_app.lua",
+      "size": 8645
+    },
+    "skin3d_all_inc_config": {
+      "md5": "1a58eebb430c37a5",
+      "path": "config/skin3d_all_inc_config.lua",
+      "size": 4600
+    },
+    "skin3d_config": {
+      "md5": "2c7307646cc85b70",
+      "path": "config/skin3d_config.lua",
+      "size": 35242
+    },
+    "social_scene_config": {
+      "md5": "89f7219b482a5315",
+      "path": "config/social_scene_config.lua",
+      "size": 3383
+    },
+    "start_announcement": {
+      "md5": "69101820928f43bd",
+      "path": "config/start_announcement.lua",
+      "size": 6
+    },
+    "start_notice": {
+      "md5": "9d9782bc6751409a",
+      "path": "config/start_notice.lua",
+      "size": 10582
+    },
+    "sysmsg_config": {
+      "md5": "c0464aaf120387c1",
+      "path": "config/sysmsg_config.lua",
+      "size": 401
+    },
+    "teamup_map": {
+      "md5": "ab71bf094ad0925b",
+      "path": "config/teamup_map.lua",
+      "size": 859
+    },
+    "title_config": {
+      "md5": "af8eb8b21914ddfb",
+      "path": "config/title_config.lua",
+      "size": 1857
+    },
+    "tongji": {
+      "md5": "14497dd305de6757",
+      "path": "config/tongji.lua",
+      "size": 106
+    },
+    "treasure_chest_config": {
+      "md5": "9cc78879e8fc02ef",
+      "path": "config/treasure_chest_config.lua",
+      "size": 2070
+    },
+    "trigger_config": {
+      "md5": "e19866e4793fe75b",
+      "path": "config/trigger_config.lua",
+      "size": 70510
+    },
+    "ugc_config": {
+      "md5": "8104fbb08330817c",
+      "path": "config/ugc_config.lua",
+      "size": 111015
+    },
+    "version": {
+      "md5": "6f4f05d5fbeef60f",
+      "path": "config/version.lua",
+      "size": 204327
+    },
+    "version2": {
+      "md5": "82553c3f84ce75e6",
+      "path": "config/version2.lua",
+      "size": 4722813
+    },
+    "version2_sec": {
+      "md5": "2396ca9579d7b0e7",
+      "path": "config/version2_sec.lua",
+      "size": 6297098
+    },
+    "version_sec": {
+      "md5": "c8b2252926ab1957",
+      "path": "config/version_sec.lua",
+      "size": 272450
+    }
+  }
+}

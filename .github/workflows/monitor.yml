@@ -1,0 +1,156 @@
+name: MiniWorld Update Monitor
+
+on:
+  schedule:
+    - cron: "0 */8 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: miniworld-update-monitor
+  cancel-in-progress: false
+
+jobs:
+  monitor:
+    name: Monitor
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Run monitor
+        id: monitor
+        continue-on-error: true
+        env:
+          MNCLIENT_SESSION_JSON: ${{ secrets.MNCLIENT_SESSION_JSON }}
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/mw"
+          python3 monitor.py \
+            --json \
+            --game-host off \
+            --baseline baseline.json \
+            --state state.json \
+            --state-public \
+            --download-dir downloads \
+            > "$RUNNER_TEMP/mw/report.json"
+
+      - name: Commit hotfix and config downloads
+        if: always() && steps.monitor.outcome == 'success'
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add downloads
+          if git diff --cached --quiet; then
+            echo "no download changes"
+            exit 0
+          fi
+          git commit -m "chore: update MiniWorld hotfix/config downloads"
+          git push
+
+      - name: Create game version release
+        id: release
+        if: always() && steps.monitor.outcome == 'success'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPORT: ${{ runner.temp }}/mw/report.json
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import json, os, re
+          from pathlib import Path
+
+          report = Path(os.environ["REPORT"])
+          if not report.is_file():
+              print("no report")
+              raise SystemExit(0)
+          data = json.loads(report.read_text())
+          body = (data.get("channels") or {}).get("body") or {}
+          diff = body.get("state_diff") or {}
+          keys = [k for k in ("curver64", "client_version", "client_version_init") if k in diff]
+          if not keys:
+              print("no game version change")
+              raise SystemExit(0)
+
+          version = body.get("client_version") or body.get("curver64") or "unknown"
+          tag = "v" + re.sub(r"[^0-9A-Za-z._-]", "-", str(version))
+          title = f"MiniWorld {version}"
+
+          bases = body.get("bases") or []
+          base = bases[0] if bases else ""
+          latest = body.get("latest_patch") or {}
+          lines = [
+              "MiniWorld 游戏版本更新。",
+              "",
+              f"- 客户端版本: `{body.get('client_version')}` (version_init `{body.get('client_version_init')}`)",
+              f"- 启动器 CurVer64: `{body.get('curver64')}`",
+              f"- 补丁链条目: `{body.get('patch_count')}`，最新目标 `{body.get('latest_patch_target')}`",
+              "",
+              "## 更新地址",
+              "",
+              f"- 版本清单: {body.get('version_json_url')}",
+          ]
+          if base:
+              lines.append(f"- 下载根目录: {base}")
+          if body.get("latest_patch_url"):
+              lines.append(f"- 最新补丁: {body.get('latest_patch_url')}")
+          if body.get("first_patch_url"):
+              lines.append(f"- 完整包: {body.get('first_patch_url')}")
+          if body.get("md5filesdata_url"):
+              lines.append(f"- 逐文件清单: {body.get('md5filesdata_url')}")
+          lines += [
+              "",
+              "> 本次 release 不上传文件，仅记录游戏版本与官方更新 URL。",
+          ]
+          Path("release-tag.txt").write_text(tag)
+          Path("release-title.txt").write_text(title)
+          Path("release-notes.md").write_text("\n".join(lines) + "\n")
+          print(f"release {tag}")
+          PY
+
+          TAG="$(cat release-tag.txt)"
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            echo "release $TAG already exists"
+            exit 0
+          fi
+          gh release create "$TAG" \
+            --title "$(cat release-title.txt)" \
+            --notes-file release-notes.md \
+            --latest
+
+      - name: Commit state
+        if: always() && steps.monitor.outcome == 'success' && steps.release.outcome == 'success'
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state.json
+          if git diff --cached --quiet; then
+            echo "no state changes"
+            exit 0
+          fi
+          git commit -m "chore: update MiniWorld monitor state"
+          git push
+
+      - name: Summary
+        if: always()
+        env:
+          OUTCOME: ${{ steps.monitor.outcome }}
+          RELEASE_OUTCOME: ${{ steps.release.outcome }}
+        run: |
+          {
+            echo "## MiniWorld update monitor"
+            echo
+            echo "| Item | Value |"
+            echo "| --- | --- |"
+            echo "| monitor | $OUTCOME |"
+            echo "| release | $RELEASE_OUTCOME |"
+            echo "| commit | \`$GITHUB_SHA\` |"
+          } >> "$GITHUB_STEP_SUMMARY"
+          if [ "$OUTCOME" != "success" ]; then
+            echo "::error::monitor failed; state was not advanced"
+            exit 1
+          fi

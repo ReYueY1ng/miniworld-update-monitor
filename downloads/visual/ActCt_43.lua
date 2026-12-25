@@ -1,0 +1,70 @@
+{
+  template = {
+    {
+      mainTitle = [[迷你瞬间]],
+      id = 'ActCt_43_1',
+      act_ctrl = {
+        version_min = '1.42.0',
+        apiids_no = '12,100,101,121,122,109,199,399,123,124,110,127,126,125,102,410,112,113,128,402,129,116,117,118,114,119,130,131,132',
+        switch = 1,
+        startTime = 1732707032000,
+        endTime = 1830239652000,
+      },
+      video_list = {
+        {
+          id = 1,
+          video_name = '深圳野生动物园联动',
+          video_big_png = 'https://webpicture.mini1.cn/20250323/1121491d69f90c-fe43-4d48-89be-c7ff2d7b97d9.jpg',
+          mask_ctrl = 1,
+          dynamic_id = '1109_1742699763',
+          apiids_no = '61',
+        },
+        {
+          id = 2,
+          video_name = '一起走过的这两年',
+          video_big_png = 'https://webpicture.mini1.cn/20250323/1119395dbddd12-ff0a-e36e-dec7-51607f320867.jpg',
+          mask_ctrl = 1,
+          dynamic_id = '1109_1742699840',
+        },
+        {
+          id = 3,
+          video_name = '奶龙来迷你啦！',
+          video_big_png = 'https://webpicture.mini1.cn/20250122/1753348bd21e65-a56e-5fcd-9201-b0431643b0d1.jpg',
+          mask_ctrl = 1,
+          dynamic_id = '1109_1737600944',
+          apiids_no = '45',
+        },
+        {
+          id = 4,
+          video_name = '与你相遇，在最美沙盒',
+          video_big_png = 'https://webpicture.mini1.cn/20241204/190408125a64e1-1c76-0163-7964-fd22d381ebb0.jpg',
+          mask_ctrl = 1,
+          dynamic_id = '1109_1733310197',
+        },
+        {
+          id = 5,
+          video_name = '以花语致你，从含苞到绽放',
+          video_big_png = 'https://webpicture.mini1.cn/20241030/18322807a5484d-4f6a-8db5-663c-cc1c8de66158.jpg',
+          mask_ctrl = 1,
+          dynamic_id = '1109_1730356612',
+          apiids_no = '45',
+        },
+        {
+          id = 6,
+          video_name = '与你相遇，在最美沙盒',
+          video_big_png = 'https://webpicture.mini1.cn/20241030/1832358e86ea05-aafb-bcea-423f-a303e55ad6a7.jpg',
+          mask_ctrl = 1,
+          dynamic_id = '1109_1730356888',
+          apiids_no = '45',
+        },
+        {
+          id = 7,
+          video_name = '越南玩家用迷你创作工具获奖',
+          video_big_png = 'https://webpicture.mini1.cn/20241217/131105cbd9dc35-8af2-521d-e5da-31f071f6d2d8.png',
+          mask_ctrl = 1,
+          dynamic_id = '1109_1734412127',
+        },
+      },
+    },
+  },
+}

@@ -1,0 +1,196 @@
+-- 插件
+{
+	--内置包
+	apk_packs = 
+	{
+		title = 'Texture Pack',
+
+		{
+			id     = 10001,
+			uuid   = '3a3fefca-3b02-11e7-a919-92ebcb67fe33',
+
+			author = '迷你队长',
+			en_author = 'Mini-Captain',
+			tw_author = '迷你隊長',
+			tha_author = 'กัปตันมินิ',
+			esn_author = 'Minicapitán',
+			ptb_author = 'Mini-Capitão',
+			fra_author = 'Mini-capitaine',
+			jpn_author = 'ミニキャプテン',
+			ara_author = 'كابتن صغير',
+			kor_author = 'Mini-Captain',
+			vie_author = 'Thuyền trưởng nhỏ',
+			rus_author = 'Мини-капитан',
+			tur_author = 'Mini Kaptan',
+			ita_author = 'Mini-capitano',
+			ger_author = 'كMini-Kapitän',
+			ind_author = 'Kapten-Mini',     
+
+			uin    = 1000,
+
+			name = '卡通材质包',
+			en_name = 'Cartoon Style',
+			tw_name = '卡通材質包',
+			tha_name = 'การ์ตูน',
+			esn_name = 'Estilo Cartoon',
+			ptb_name = 'Desenho', 
+			fra_name = 'dessin animé', 
+			jpn_name = 'アニメ風', 
+			ara_name = 'Cartoon-style',
+			kor_name = '만화',
+			vie_name = 'Phong cách cartoon',
+			rus_name = 'мультипликация', 
+			tur_name = 'Karikatür tarzı', 
+			ita_name = 'Cartoon-style', 
+			ger_name = 'Cartoon',
+			ind_name = 'Style-Kartun',
+			
+			desc = '由迷你世界官方推出的卡通风格材质包，欢迎大家使用。', 
+			en_desc = 'Cartoon-style texture pack released by Mini World Team.',
+			tw_desc = '由迷你世界官方推出的卡通風格材質包，歡迎大家使用。',
+			tha_desc = 'แพ็ควัสดุรูปแบบการ์ตูน สร้างโดยมินิเวิลด์อย่างเป็นทางการ ยินดีต้อนรับในการใช้งาน',
+			esn_desc = 'Paquete de texturas de estilo de dibujo animado',
+			ptb_desc = 'Pacote de Cartunização liberado pela equipe Mini World.',
+			fra_desc = 'Pack de textures au airs de dessin animé proposé par MiniWorld',
+			jpn_desc = 'Mini World チームが展開したアニメ風の材料パッケージ',
+			ara_desc = 'Cartoon-style texture pack released by Mini World Team',
+			kor_desc = '소형 가방 만화 재질이 발표한 세계 팀',
+			vie_desc = 'Gói chất liệu theo phong cách hoạt hình (cartoon) được tạo bởi nhà phát hành game Mini World',
+			rus_desc = 'Мультфильм стиле пакет текстуры, выпущенный мини-World Team',
+			tur_desc = 'Mini World ekibi tarafından sunulan karikatür tarzı doku paketi',
+			ita_desc = 'Pacchetto texture in stile cartoon rilasciato da Mini World Team',
+			ger_desc = 'Cartoon-Stil Textur-Paket von Mini World Team veröffentlicht',
+			ind_desc = 'Tekstur kartun yang dirilis oleh Tim Mini World.',
+
+			pic    = 'http://map1.mini1.cn/map/2/static/cz2.png',    --截图
+			price  = { id=10000, num=61 },  --价格
+		},
+
+		{
+			id     = 10002,
+			uuid   = 'aef3f5e6-48be-4631-b20f-d386bc333f99',
+
+			author = '迷你队长',
+			en_author = 'Mini-Captain',
+			tw_author = '迷你隊長',
+			tha_author = 'กัปตันมินิ',
+			esn_author = 'Minicapitán',
+			ptb_author = 'Mini-Capitão',
+			fra_author = 'Mini-capitaine',
+			jpn_author = 'ミニキャプテン',
+			ara_author = 'كابتن صغير',
+			kor_author = 'Mini-Captain',
+			vie_author = 'Thuyền trưởng nhỏ',
+			rus_author = 'Мини-капитан',
+			tur_author = 'Mini Kaptan',
+			ita_author = 'Mini-capitano',
+			ger_author = 'كMini-Kapitän',
+			ind_author = 'Kapten-Mini',  
+
+
+			uin    = 1000,
+			
+			name = '写实材质包',
+			en_name = 'Realistic Style', 
+			tw_name = '寫實材質包',
+			tha_name = 'สมจริง',
+			esn_name = 'Estilo Realista',
+			ptb_name = 'Pacote Realístico', 
+			fra_name = 'Style réaliste', 
+			jpn_name = '写実風', 
+			ara_name = 'النمط الواقعي',
+			kor_name = '진짜 스타일',
+			vie_name = 'Phong cách thực tế',
+			rus_name = 'реалистический', 
+			tur_name = 'Gerçekçi Tarzı', 
+			ita_name = 'Stile realistico', 
+			ger_name = 'Realistisch',
+			ind_name = 'Style realistis',
+
+
+
+			desc = '由迷你世界官方推出的写实风格材质包，欢迎大家使用。',
+			en_desc = 'Realistic style texture pack released by Mini World Team.',
+			tw_desc = '由迷你世界官方推出的寫實風格材質包，歡迎大家使用。',
+			tha_desc = 'แพ็ควัสดุรูปแบบสมจริง สร้างโดยมินิเวิลด์อย่างเป็นทางการ ยินดีต้อนรับในการใช้งาน',
+			esn_desc = 'Paquete de texturas de estilo realista publicado por el equipo de Mini World.',
+			ptb_desc = 'Pacote de texturas realísticas liberado pela equipe Mini World.',
+			fra_desc = 'Pack de textures réalistes proposé par MiniWorld',
+			jpn_desc = 'Mini World チームが展開した写実風の材料パッケージ',
+			ara_desc = 'نرحب بكم لاستخدام النمط الواقعي الذي تم اطلاقه من قبل لعبة العالم المصغر',
+			kor_desc = '진짜 스타일 좀 작은 세계 팀 발표한 무늬',
+			vie_desc = 'Gói chất liệu theo phong cách thực tế được tạo bởi nhà phát hành game Mini World',
+			rus_desc = 'Реалистичный пакет текстурных стилей, выпущенный командой Mini World Team',
+			tur_desc = 'Mini World ekibi tarafından sunulan gerçekçi tarzı doku paketi',
+			ita_desc = 'Pacchetto texture di stile realistico rilasciato da Mini World Team',
+			ger_desc = 'Realistisches Style-Textur-Paket, veröffentlicht von Mini World Team',
+			ind_desc = 'Tekstur realistis yang dirilis oleh Tim Mini World.',
+
+
+			pic    = 'http://map1.mini1.cn/map/2/static/cz1.png',   --截图
+			price  = { id=10002, num=99 },    --价格
+		},
+		
+		{
+			id     = 10003,
+			uuid   = '880bf14b-3309-475e-912f-c856e91149ca',
+
+			author = '迷你队长',
+			en_author = 'Mini-Captain',
+			tw_author = '迷你隊長',
+			tha_author = 'กัปตันมินิ',
+			esn_author = 'Minicapitán',
+			ptb_author = 'Mini-Capitão',
+			fra_author = 'Mini-capitaine',
+			jpn_author = 'ミニキャプテン',
+			ara_author = 'كابتن صغير',
+			kor_author = 'Mini-Captain',
+			vie_author = 'Thuyền trưởng nhỏ',
+			rus_author = 'Мини-капитан',
+			tur_author = 'Mini Kaptan',
+			ita_author = 'Mini-capitano',
+			ger_author = 'كMini-Kapitän',
+			ind_author = 'Kapten-Mini',     
+
+			uin    = 1000,
+
+			name = '卡通材质包 2.0',
+			en_name = 'Cartoon Style 2.0',
+			tw_name = '卡通材質包 2.0',
+			tha_name = 'การ์ตูน 2.0',
+			esn_name = 'Estilo Cartoon 2.0',
+			ptb_name = 'Desenho 2.0', 
+			fra_name = 'dessin animé 2.0', 
+			jpn_name = 'アニメ風 2.0', 
+			ara_name = 'Cartoon-style 2.0',
+			kor_name = '만화 2.0',
+			vie_name = 'Phong cách cartoon 2.0',
+			rus_name = 'мультипликация 2.0', 
+			tur_name = 'Karikatür tarzı 2.0', 
+			ita_name = 'Cartoon-style 2.0', 
+			ger_name = 'Cartoon 2.0',
+			ind_name = 'Style-Kartun 2.0',
+
+			desc = '由迷你世界官方推出的卡通风格材质包 2.0，欢迎大家使用。', 
+			en_desc = 'Cartoon-style texture pack 2.0 released by Mini World Team.',
+			tw_desc = '由迷你世界官方推出的卡通风格材质包 2.0，欢迎大家使用。',
+			tha_desc = 'แพ็ควัสดุรูปแบบการ์ตูน 2.0 สร้างโดยมินิเวิลด์อย่างเป็นทางการ ยินดีต้อนรับในการใช้งาน',
+			esn_desc = 'Paquete de texturas de estilo de dibujo animado 2.0',
+			ptb_desc = 'Pacote de Cartunização 2.0 liberado pela equipe Mini World.',
+			fra_desc = 'Pack de textures au airs de dessin animé 2.0 proposé par MiniWorld',
+			jpn_desc = 'Mini World チームが展開したアニメ風の材料パッケージ 2.0',
+			ara_desc = 'Cartoon-style texture pack 2.0 released by Mini World Team',
+			kor_desc = '소형 가방 만화 재질이 발표한 세계 팀 2.0',
+			vie_desc = 'Gói chất liệu theo phong cách hoạt hình (cartoon) 2.0 được tạo bởi nhà phát hành game Mini World',
+			rus_desc = 'Мультфильм стиле пакет текстуры 2.0, выпущенный мини-World Team',
+			tur_desc = 'Mini World ekibi tarafından sunulan karikatür tarzı doku paketi 2.0',
+			ita_desc = 'Pacchetto texture in stile cartoon rilasciato da Mini World Team 2.0',
+			ger_desc = 'Cartoon-Stil Textur-Paket von Mini World Team veröffentlicht 2.0',
+			ind_desc = 'Tekstur kartun yang dirilis oleh Tim Mini World 2.0.',
+
+			pic    = 'http://ws-mdownload.mini1.cn/party/20240111095802.png',    --截图
+			price  = { id=10000, num=61 },  --价格
+        },
+	},
+
+};
