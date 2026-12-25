@@ -1504,9 +1504,12 @@ def render_report(result: dict, installed: dict, cfg_apiid: int = 110) -> str:
         dl = (result.get("downloads") or {}).get("config")
         if dl:
             c = dl.get("counts") or {}
+            note = ""
+            if dl.get("index_file_count") and dl.get("index_file_count") != dl.get("file_count"):
+                note = f"（索引 {dl['index_file_count']} 个；configIndex/_speed_zip_ 轮换不入库）"
             out.append(
                 f"  · 已下载配置 {dl.get('file_count')} 个文件（新增 {c.get('downloaded', 0)} / 缓存 {c.get('cached', 0)} / 失败 {c.get('failed', 0)}，"
-                f"共 {(dl.get('total_bytes') or 0) / 1024 / 1024:.1f} MB）→ {result['downloads'].get('dir')}/config/"
+                f"共 {(dl.get('total_bytes') or 0) / 1024 / 1024:.1f} MB）{note}→ {result['downloads'].get('dir')}/config/"
             )
         vis = (result.get("downloads") or {}).get("visual")
         if vis:
