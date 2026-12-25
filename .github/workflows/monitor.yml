@@ -37,6 +37,26 @@ jobs:
             --download-dir downloads \
             > "$RUNNER_TEMP/mw/report.json"
 
+      - name: Report monitor errors
+        if: always()
+        env:
+          REPORT: ${{ runner.temp }}/mw/report.json
+        run: |
+          python3 - <<'PY'
+          import json, os
+          from pathlib import Path
+
+          p = Path(os.environ["REPORT"])
+          if not p.is_file():
+              print("no report")
+              raise SystemExit(0)
+          data = json.loads(p.read_text())
+          print("errors:", json.dumps(data.get("errors") or {}, ensure_ascii=False))
+          print("statuses:", {k: v.get("status") for k, v in (data.get("channels") or {}).items()})
+          for key, value in (data.get("errors") or {}).items():
+              print(f"::error::{key}: {value}")
+          PY
+
       - name: Commit hotfix and config downloads
         if: always() && steps.monitor.outcome == 'success'
         run: |
