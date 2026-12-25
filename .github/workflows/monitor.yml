@@ -107,6 +107,8 @@ jobs:
 
           version = body.get("client_version") or body.get("curver64") or "unknown"
           tag = "v" + re.sub(r"[^0-9A-Za-z._-]", "-", str(version))
+          if "curver64" in keys and not ("client_version" in keys or "client_version_init" in keys):
+              tag += "-curver-" + re.sub(r"[^0-9A-Za-z._-]", "-", str(body.get("curver64") or "unknown"))
           title = f"MiniWorld {version}"
 
           bases = body.get("bases") or []
