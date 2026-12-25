@@ -56,7 +56,7 @@ python3 monitor.py --game-host off --baseline baseline.json --state state.json -
 
 1. 运行 `monitor.py --game-host off --baseline baseline.json --state state.json --state-public`；
 2. 有下载变化时提交并 push `downloads/`；
-3. 检测到游戏版本变化（`curver64` / `client_version` / `client_version_init` 与上次 `state.json` 不同）时创建 GitHub Release，tag 形如 `v1.62.10`，**不上传文件**，只写更新 URL；
+3. 检测到游戏版本变化（`state.json` 与上次不同，或远端 `version_init` / `CurVer64` 与已装 `baseline.json` 不同）时创建 GitHub Release，tag 形如 `v1.62.10`，**不上传文件**，只写更新 URL；已有同名 release 则跳过；
 4. 成功后才提交 `state.json`，失败则下次自动重试。
 
 需要在仓库 Settings → Secrets and variables → Actions 配置：
@@ -65,6 +65,8 @@ python3 monitor.py --game-host off --baseline baseline.json --state state.json -
 - 或分别配置 `MINI_UIN`、`MINI_S2`、`MINI_S2T`、`MINI_DEVICE_ID`。
 
 `get_cf_info` 需要有效登录态；session 过期后需要更新 secret。没有游戏机 ssh 时 `pkg` 通道会跳过（签名请求无法在 runner 上生成），Lua hotfix 与配置通道正常。
+
+当前已自动创建 `v1.62.10` release（无附件，仅更新 URL）。
 
 ## 不保存游戏本体和 pkg
 
