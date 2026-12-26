@@ -4,6 +4,12 @@ GitHub: https://github.com/ReYueY1ng/miniworld-update-monitor
 
 监控《迷你世界》PC 客户端的四类官方更新，只读取清单与接口元数据，**不下载、不保存游戏本体和 pkg**。
 
+## 文档
+
+- [docs/hotfixes.md](docs/hotfixes.md)：当前生效 Lua 热更 `version2_1.62` 的逐条作用、覆盖目标与过时项
+- [docs/configs.md](docs/configs.md)：94 个稳定配置说明（附 [CSV](docs/config-index.csv)）
+- [docs/visual-configs.md](docs/visual-configs.md)：403 个 visual config 说明（附 [CSV](docs/visual-index.csv)）
+
 ## 监控的四类更新
 
 | 通道 | 数据来源 | 判断方式 |
