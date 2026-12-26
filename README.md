@@ -2,7 +2,7 @@
 
 GitHub: https://github.com/ReYueY1ng/miniworld-update-monitor
 
-监控《迷你世界》PC 客户端的四类官方更新，只读取清单与接口元数据，**不下载、不保存游戏本体和 pkg**。
+监控《迷你世界》PC 客户端的四类官方更新，只读取清单与接口元数据，**不下载、不保存游戏本体和 pkg**（只缓存配置与 Lua 热更文件）。
 
 ## 文档
 
