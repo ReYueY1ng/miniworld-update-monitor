@@ -59,9 +59,9 @@
 
 | 文件 | 大小 | 内容 | 状态 |
 | --- | ---: | --- | --- |
-| `version2_1.61` | 4,656,743 B | 915 个 `install`，大量 1.21–1.61 历史修复 | 仅 1.61.x 选择；1.62 不加载 |
+| `version2_1.61` | 4,656,743 B | 915 条 `ver_list` 条目（913 个带 `install`），大量 1.21–1.61 历史修复 | 仅 1.61.x 选择；1.62 不加载 |
 | `version2_1.63` | 472 B | 1 个 `install`，与条目 1 相同的 `BPMissionCfg` 空实现 | 1.63 占位；对 1.62 不生效 |
-| `version2`（fallback） | 4,722,813 B | 919 个 `install` | 只有 `configIndex` 缺少 `version2_<x.y>` 时才使用；当前 1.62 不使用 |
+| `version2`（fallback） | 4,722,813 B | 919 条 `ver_list` 条目（917 个带 `install`） | 只有 `configIndex` 缺少 `version2_<x.y>` 时才使用；当前 1.62 不使用 |
 | `version2_sec` | 6,297,098 B | `version2` 的安全/校验变体 | 未在启动逻辑中直接检索到引用 |
 | `version.patch` | — | `version` 配置里的 `patch` 数组；当前只有 `ver_list="0.37.10"`、`apiids="45"`、`fn=d6b210...` | 对 1.62.0 / apiid 110 不匹配；`ns_hotfix.check_patch` 不会下载 |
 
