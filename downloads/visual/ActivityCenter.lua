@@ -582,6 +582,14 @@
       menu2 = {
         {
           sort = 1,
+          title = '依诺首播',
+          act_template = '9',
+          actid = '302628',
+          bubble = {},
+          isExtLink = '1',
+        },
+        {
+          sort = 1,
           title = '周边好物上新',
           act_template = '9',
           actid = '302627',

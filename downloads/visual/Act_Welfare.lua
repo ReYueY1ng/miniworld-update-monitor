@@ -219,6 +219,56 @@
       children = {
         {
           baseInfo = {
+            id = 50532,
+            weight = 1,
+            title = '【萌趣杯】迷你派对赛：依诺首播回归！',
+            name = '快手',
+            giftType = 0,
+            jump = {
+              action_txt = '前往了解',
+              action_url = 'https://ppg.viviv.com/doodle/YqhdKFfw.html?uni_src=HSFPHC&layoutType=4&noBackNavi=true&openBrowser=1',
+              need_press_action = 1,
+              action = 99,
+            },
+            task = {
+              repeat_task = {
+                cd = 1,
+                time = 1,
+                max = 10000,
+                gift_add_up = 0,
+              },
+              task_conditions = {
+                {
+                  key = 'login_day',
+                  value = '0',
+                },
+              },
+            },
+            gift = {
+              {
+                id = 12963,
+                idOutMap = 12963,
+                num = 1,
+              },
+            },
+          },
+          ctrlInfo = {
+            {
+              key = 'start_time',
+              value = '2026-12-26 00:00:00',
+            },
+            {
+              key = 'end_time',
+              value = '2026-12-28 23:59:59',
+            },
+            {
+              key = 'close_time',
+              value = '2026-12-28 23:59:59',
+            },
+          },
+        },
+        {
+          baseInfo = {
             id = 50529,
             weight = 1,
             title = '快手使用合剪模板制作视频，一键发布赢好礼！',
@@ -358,62 +408,7 @@
         title = '直播高版本',
         isExtLink = 1,
       },
-      children = {
-        {
-          baseInfo = {
-            id = 50512,
-            weight = 0,
-            title = '本周五：鹿角少年[奥利安]全网首发限时19.9元！',
-            name = '直播预告',
-            giftType = 0,
-            jump = {
-              action_txt = '前往直播',
-              action_url = 'https://v.kuaishou.com/JfjcGz9y?openBrowser=1',
-              need_press_action = 1,
-              action = 99,
-            },
-            task = {
-              repeat_task = {
-                cd = 1,
-                time = 1,
-                max = 100000,
-                gift_add_up = 0,
-              },
-              task_conditions = {
-                {
-                  key = 'login_day',
-                  value = '0',
-                },
-              },
-            },
-            gift = {
-              {
-                id = 12963,
-                num = 1,
-                idOutMap = 12963,
-              },
-            },
-          },
-          ctrlInfo = {
-            {
-              key = 'start_time',
-              value = '2026-12-22 00:00:00',
-            },
-            {
-              key = 'end_time',
-              value = '2026-12-25 21:30:00',
-            },
-            {
-              key = 'close_time',
-              value = '2026-12-25 21:30:00',
-            },
-            {
-              key = 'apiids_no',
-              value = '97,58,7,6',
-            },
-          },
-        },
-      },
+      children = {},
     },
     {
       baseInfo = {

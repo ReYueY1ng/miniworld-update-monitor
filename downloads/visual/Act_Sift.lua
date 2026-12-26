@@ -3,6 +3,56 @@
   sifts = {
     {
       baseInfo = {
+        id = 302628,
+        weight = 5,
+        title = '快手',
+        red_day = 0,
+        isExtLink = 1,
+        tag = {
+          tag_txt = 0,
+          tag_color = 0,
+        },
+        button = {
+          time = '依诺首播回归迷你',
+          action_txt = '前往了解',
+          newJmpBtn = {
+            name = '外链',
+            id = 110204,
+            vParam = '{url = "https://ppg.viviv.com/doodle/YqhdKFfw.html?uni_src=HSFPHC&layoutType=4&noBackNavi=true&openBrowser=1"}',
+            status = '1',
+            _id = 'DmbYgazuSo06PHvocJKly',
+          },
+        },
+        image = {
+          pic2 = 'https://webpicture.mini1.cn/20261226/10464155140f62-b532-ad87-4cbd-6d8650055c3b.jpg',
+          check_size = 0,
+          newJmpImg = {
+            name = '外链',
+            id = 110204,
+            vParam = '{url = "https://ppg.viviv.com/doodle/YqhdKFfw.html?uni_src=HSFPHC&layoutType=4&noBackNavi=true&openBrowser=1"}',
+            status = '1',
+            _id = 'DmbYgazuSo06PHvocJKly',
+          },
+        },
+        contents = {},
+      },
+      ctrlInfo = {
+        {
+          key = 'start_time',
+          value = '2026/12/10 00:00:00',
+        },
+        {
+          key = 'end_time',
+          value = '2026/12/28 23:59:59',
+        },
+        {
+          key = 'apiids_no ',
+          value = '7,6,100,101,121,122,109,199,399,123,124,110,127,126,125,102,410,112,113,128,402,129,116,117,118,114,119,130,131,132',
+        },
+      },
+    },
+    {
+      baseInfo = {
         id = 302626,
         weight = 5,
         title = '雪宝快手活动',
@@ -48,46 +98,6 @@
         {
           key = 'apiids_no ',
           value = '7,12,13,21,36,6,100,101,121,122,109,199,399,123,124,110,127,126,125,102,410,112,113,128,402,129,116,117,118,114,119,130,131,132',
-        },
-      },
-    },
-    {
-      baseInfo = {
-        id = 101422,
-        weight = 5,
-        title = '直播预告',
-        red_day = 0,
-        isExtLink = 1,
-        tag = {
-          tag_txt = 0,
-          tag_color = 0,
-        },
-        button = {
-          time = '本周五17:30，一起来直播间欢度圣诞节！',
-          action_txt = '前往了解',
-          action_url = 'https://v.kuaishou.com/JfjcGz9y?openBrowser=1',
-          action_button = 99,
-        },
-        image = {
-          pic2 = 'https://webpicture.mini1.cn/20261222/1805437ee3c21d-ffaa-d45c-9db8-b507e5fdb0ef.jpg',
-          check_size = 0,
-          pic_url = 'https://v.kuaishou.com/JfjcGz9y?openBrowser=1',
-          action_pic = 99,
-        },
-        contents = {},
-      },
-      ctrlInfo = {
-        {
-          key = 'start_time',
-          value = '2026/11/21 17:32:00',
-        },
-        {
-          key = 'end_time',
-          value = '2026/12/25 21:30:00',
-        },
-        {
-          key = 'apiids_no',
-          value = '97,58,7,6',
         },
       },
     },
