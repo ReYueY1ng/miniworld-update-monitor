@@ -3,7 +3,7 @@
   "subdir": "visual",
   "file_count": 403,
   "unique_md5": 398,
-  "total_bytes": 13434897,
+  "total_bytes": 13435846,
   "files": {
     "AIsystem": {
       "md5": "e8b3e168e5b5685b",
@@ -986,14 +986,14 @@
       "size": 990
     },
     "Act_PopView": {
-      "md5": "b55448fff26dec4c",
+      "md5": "1e18acba938fb54a",
       "path": "visual/Act_PopView.lua",
-      "size": 12348
+      "size": 13074
     },
     "Act_Sift": {
-      "md5": "05c64a2db70d365d",
+      "md5": "08bef502ce508713",
       "path": "visual/Act_Sift.lua",
-      "size": 7612
+      "size": 7622
     },
     "Act_SummerMenu": {
       "md5": "d0443a2fc66f5ee4",
@@ -1001,9 +1001,9 @@
       "size": 21396
     },
     "Act_Welfare": {
-      "md5": "e5f8fc0aa0a3a4f7",
+      "md5": "4778238ea0be8fba",
       "path": "visual/Act_Welfare.lua",
-      "size": 20380
+      "size": 20593
     },
     "ActivityCenter": {
       "md5": "5a4c1a58b7dd1aa3",
@@ -1156,7 +1156,7 @@
       "size": 5766
     },
     "GameLobby": {
-      "md5": "c5f431933119930c",
+      "md5": "ee1fbd7154c89238",
       "path": "visual/GameLobby.lua",
       "size": 81142
     },

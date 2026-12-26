@@ -3463,11 +3463,11 @@
 },  teamMapCfgs =  {
   arrMapsCfgs = {
     {
-      mid = '95169062821045',
+      mid = '20071845381968',
       pos = 1,
-      starttime = 1790784000000,
-      endtime = 1791388800000,
-      desc = '国庆partygame',
+      starttime = 1798251000000,
+      endtime = 1798992000000,
+      desc = '双旦打工图',
     },
   },
 },  h5GameSecondTabs =  {
