@@ -1,6 +1,6 @@
 # 文档索引
 
-快照：2026-12-26，客户端基线 1.62.0 / app_ver 81408 / CurVer64 3.2.6.8。
+数据快照：2026-12-26（config 下载于 2026-12-25；visual 于 2026-12-26 增量刷新）。客户端基线 1.62.0 / app_ver 81408 / CurVer64 3.2.6.8。
 
 - [hotfixes.md](hotfixes.md)：当前生效的 Lua 热更 `version2_1.62` 逐条作用、覆盖目标、1.62 实际状态与过时项；其他 `version2_1.61/1.63`、fallback、`version.patch` 的说明。
 - [configs.md](configs.md)：`get_cf_info` 的 94 个稳定配置说明；完整逐项数据在 [config-index.csv](config-index.csv)。

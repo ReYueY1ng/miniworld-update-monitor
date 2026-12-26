@@ -16,7 +16,7 @@
 | # | 位置 | 条件 | 覆盖目标 | 作用 | 1.62 实际状态 |
 | ---: | --- | --- | --- | --- | --- |
 | 1 | `:4-15` | `ver_list="all"` | `BPMissionCfg:GetNeedShowMissionIdList` | 旧版“悦享卡任务弹窗”修复：让 BP 任务弹窗列表为空 | **无操作**：1.62 dump 中没有 `BPMissionCfg` / `GetNeedShowMissionIdList`，`if` 条件不成立 |
-| 2 | `:16-505` | `all`，1.61.0–1.62.99 | `RoomUIMgr:RoomUIFrameCenter_OnEvent`；`RoomChatMessageFormatter:Format`、`filterContent` | 房间聊天/敏感词过滤加固：限制 `chatextend` 长度、安全解析 JSON、系统短语解码、legacy HALL 快照、`filteredContent`、敏感词蒙太奇过滤、仅上报自己的消息 | **有效**：用于修复 Venom 辅助云服触发的敏感词过滤崩溃；1.62 基础函数相似但热更版本的过滤评分/快照参数不同，不是纯重复 |
+| 2 | `:16-505` | `all`，1.61.0–1.62.99 | `RoomUIMgr:RoomUIFrameCenter_OnEvent`；`RoomChatMessageFormatter:Format`、`filterContent` | 房间聊天/敏感词过滤加固：限制 `chatextend` 长度、安全解析 JSON、系统短语解码、legacy HALL 快照、`filteredContent`、敏感词蒙太奇过滤、仅上报自己的消息 | **有效，但会降级评分过滤**：覆盖 1.62 基础 `Format`/`filterContent`；热更版 `filterContent` 只有两个参数，丢失 `options.withScore` 的 `CommonFilterStringAndScore` 分支 |
 | 3 | `:506-1234` | `all`，1.62.0–1.62.99 | `RoomUIMgr:RequestRoomHandhold`；`PlayerExpressionManager:CanSendActionInvite`、`SetInviteActId`、`ResetChosePlayer`、`RotatePlayerView`、`MoveToAccepterPos`、`UpdatePlayerNavigator`、`UnregisterWorldSchedulers`；`MainInterfaceCtrl:SetActionJoinBtnStatus`、`Reset`；`NewFriendMgr:IsAbilityAction` | 房间牵手邀请限制、双人动作寻路/朝向、同玩能力动作加入按钮过滤 | **有效**：1.62 基础实现有牵手方法，但缺少“双方未牵手/同队退出/跟随/骑乘/变形/距离”等新增限制与寻路修正 |
 | 4 | `:1235-1290` | `all`，1.62.0–1.62.99 | `act_149_CamelliaMainView:GetHandleNodes`、`act_149_CamelliaMainCtrl:SetActConfig`、`act_149_CamelliaBuyGiftModel:GetIncomingParam` | 山茶花活动 UI 适配：隐藏两侧阴影、背景等比铺满、左上角收集提示、购券参数透传 | **活动期间有效**：Act_149 结束后无实际作用 |
 | 5 | `:1291-1389` | `all`，1.62.0–1.62.99 | `HomePageView:ShowNewbieGuideOLDPLAYERTOWNTIPS`、`MiniSeasonSystemMgr:CheckMSNewbieGuide` | 恢复首页老玩家小镇引导触发范围；迷你季引导不再依赖小镇引导标记 39；保留玩家正在进行的引导步骤 | **有效（依赖功能开关/引导状态）**；迷你季/引导下线后失效 |
@@ -26,6 +26,7 @@
 
 - 入口：`RoomUIMgr:RoomUIFrameCenter_OnEvent("GE_UPDATE_CHATMSG", context)`。
 - 关键处理：`chatextend` 仅接受字符串且不超过 10 KiB；`JSON:decode` 失败不崩溃；`&10`/数字系统短语还原；`filterContent` 与 `SensitiveMontageFilter_CheckAndCacheRoomChat` 重写；保留 HALL legacy snapshot；只有本人消息触发上报/埋点。
+- **评分过滤降级**：1.62 基础 `Format` 调用 `self:filterContent(content, shouldFilter, options.withScore == true)`，基础 `filterContent` 在 `withScore` 时使用 `CommonFilterStringAndScore`；热更版 `filterContent` 只接收两个参数，只调用 `CommonFilterString`，因此 `withScore` 分支失效。这是兼容 1.61 的旧实现，在 1.62 上属于行为回归/过时点。
 - 时效：`version_min=1.61.0`、`version_max=1.62.99`，1.63 不再套用；注释里的飞书链接是问题单，不是版本依据。
 
 ### 条目 3：牵手/双人动作
