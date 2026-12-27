@@ -3,7 +3,7 @@
   "subdir": "visual",
   "file_count": 403,
   "unique_md5": 398,
-  "total_bytes": 13435846,
+  "total_bytes": 13439363,
   "files": {
     "AIsystem": {
       "md5": "e8b3e168e5b5685b",
@@ -986,9 +986,9 @@
       "size": 990
     },
     "Act_PopView": {
-      "md5": "1e18acba938fb54a",
+      "md5": "8b1faad529458574",
       "path": "visual/Act_PopView.lua",
-      "size": 13074
+      "size": 16591
     },
     "Act_Sift": {
       "md5": "08bef502ce508713",
