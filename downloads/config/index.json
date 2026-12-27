@@ -3,7 +3,7 @@
   "subdir": "config",
   "file_count": 94,
   "unique_md5": 93,
-  "total_bytes": 26134027,
+  "total_bytes": 26134038,
   "files": {
     "7k7k": {
       "md5": "fb936bb06f8ebb65",
@@ -301,9 +301,9 @@
       "size": 166663
     },
     "mini_studio": {
-      "md5": "8b13091038c2d04d",
+      "md5": "5378aafe8f1e7144",
       "path": "config/mini_studio.lua",
-      "size": 27469
+      "size": 27480
     },
     "minidian_config": {
       "md5": "73b50e881412a482",
