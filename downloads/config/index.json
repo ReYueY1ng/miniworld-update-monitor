@@ -301,9 +301,9 @@
       "size": 166663
     },
     "mini_studio": {
-      "md5": "5378aafe8f1e7144",
+      "md5": "79629c773cd2419f",
       "path": "config/mini_studio.lua",
-      "size": 27480
+      "size": 27515
     },
     "minidian_config": {
       "md5": "73b50e881412a482",
@@ -456,9 +456,9 @@
       "size": 111015
     },
     "version": {
-      "md5": "6f4f05d5fbeef60f",
+      "md5": "8022b95c998c12a0",
       "path": "config/version.lua",
-      "size": 204327
+      "size": 204312
     },
     "version2": {
       "md5": "82553c3f84ce75e6",
@@ -471,9 +471,9 @@
       "size": 6297098
     },
     "version_sec": {
-      "md5": "c8b2252926ab1957",
+      "md5": "9bb152ac6169189d",
       "path": "config/version_sec.lua",
-      "size": 272450
+      "size": 272430
     }
   }
 }

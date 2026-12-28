@@ -3,7 +3,7 @@
   "subdir": "visual",
   "file_count": 403,
   "unique_md5": 398,
-  "total_bytes": 13439363,
+  "total_bytes": 13437837,
   "files": {
     "AIsystem": {
       "md5": "e8b3e168e5b5685b",
@@ -436,9 +436,9 @@
       "size": 3432
     },
     "ActCt_8": {
-      "md5": "2915fd76fb9a17a8",
+      "md5": "6a62982ba0aae405",
       "path": "visual/ActCt_8.lua",
-      "size": 20864
+      "size": 21575
     },
     "ActCt_80": {
       "md5": "ae45e4fd21f8e6e0",
@@ -986,9 +986,9 @@
       "size": 990
     },
     "Act_PopView": {
-      "md5": "8b1faad529458574",
+      "md5": "d895d6fedf166148",
       "path": "visual/Act_PopView.lua",
-      "size": 16591
+      "size": 14354
     },
     "Act_Sift": {
       "md5": "08bef502ce508713",
@@ -1691,7 +1691,7 @@
       "size": 175437
     },
     "launch_page": {
-      "md5": "0f8f96f268ae884d",
+      "md5": "a683105708477c9e",
       "path": "visual/launch_page.lua",
       "size": 18568
     },
