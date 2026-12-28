@@ -14,8 +14,8 @@
     },
     "config": {
       "map": {
-        "mini_studio": "5378aafe8f1e7144",
-        "version_sec": "c8b2252926ab1957",
+        "mini_studio": "79629c773cd2419f",
+        "version_sec": "9bb152ac6169189d",
         "start_notice": "9d9782bc6751409a",
         "role_skill_config": "da5a05b301322260",
         "business_advert_config": "9e2311ebf5be4995",
@@ -26,7 +26,7 @@
         "business_def": "9af8af21d75adf4f",
         "HomeTraderDef_xls": "0b62e1e531846922",
         "HomeItemDef_xls": "deb3d02e9375987c",
-        "version": "6f4f05d5fbeef60f",
+        "version": "8022b95c998c12a0",
         "HomeTaskDef_xls": "c035fe3550952587",
         "PetSkillPackDef_xls": "004b77eeae32b915",
         "HomePrayOpenDef_xls": "97ef946bcec82c68",
