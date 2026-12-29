@@ -592,7 +592,7 @@
       menu2 = {
         {
           sort = 1,
-          title = '依诺首播',
+          title = '迷你派对赛',
           act_template = '9',
           actid = '302628',
           bubble = {},

@@ -3,7 +3,7 @@
   "subdir": "config",
   "file_count": 94,
   "unique_md5": 93,
-  "total_bytes": 26134098,
+  "total_bytes": 26135571,
   "files": {
     "7k7k": {
       "md5": "fb936bb06f8ebb65",
@@ -196,9 +196,9 @@
       "size": 6958
     },
     "business_def": {
-      "md5": "9af8af21d75adf4f",
+      "md5": "8876700abe07de05",
       "path": "config/business_def.lua",
-      "size": 13888
+      "size": 14087
     },
     "business_general_config": {
       "md5": "b4f272d5f69048e7",
@@ -301,9 +301,9 @@
       "size": 166663
     },
     "mini_studio": {
-      "md5": "15e04ee5f3aed58a",
+      "md5": "a50744f1faf55ddf",
       "path": "config/mini_studio.lua",
-      "size": 27527
+      "size": 27584
     },
     "minidian_config": {
       "md5": "73b50e881412a482",
@@ -311,9 +311,9 @@
       "size": 131343
     },
     "minidian_lottery": {
-      "md5": "4b7fbdc2129eb0a8",
+      "md5": "d6fb0b05cc95ce97",
       "path": "config/minidian_lottery.lua",
-      "size": 112759
+      "size": 113735
     },
     "mission": {
       "md5": "1744d051f6efc268",
@@ -371,9 +371,9 @@
       "size": 7304
     },
     "server_filter": {
-      "md5": "76f253ac860bc41b",
+      "md5": "2f99fe9a45d404cb",
       "path": "config/server_filter.lua",
-      "size": 104058
+      "size": 104102
     },
     "server_filter_3": {
       "md5": "426778796eadb81d",
@@ -456,9 +456,9 @@
       "size": 111015
     },
     "version": {
-      "md5": "375240634c1c7af6",
+      "md5": "debd530fd594e54a",
       "path": "config/version.lua",
-      "size": 204332
+      "size": 204417
     },
     "version2": {
       "md5": "82553c3f84ce75e6",
@@ -471,9 +471,9 @@
       "size": 6297098
     },
     "version_sec": {
-      "md5": "347383a2cceaf313",
+      "md5": "985706b6e387163c",
       "path": "config/version_sec.lua",
-      "size": 272458
+      "size": 272570
     }
   }
 }

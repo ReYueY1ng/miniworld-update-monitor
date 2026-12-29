@@ -6053,5 +6053,33 @@
       item_id4 = 39690,
       item_num4 = 1,
     },
+    {
+      erp_id = '2701020000',
+      goods_type = '皮肤',
+      goods_name = '【装扮】红魔雅米 直播间首发 【迷你世界】 官方直充',
+      item_id1 = 27529,
+      item_num1 = 1,
+    },
+    {
+      erp_id = '2701020001',
+      goods_type = '皮肤',
+      goods_name = '【装扮】岁岁 【迷你世界】 官方直充',
+      item_id1 = 27548,
+      item_num1 = 1,
+    },
+    {
+      erp_id = '2701020002',
+      goods_type = '皮肤',
+      goods_name = '【装扮】阿七 【迷你世界】 官方直充',
+      item_id1 = 27547,
+      item_num1 = 1,
+    },
+    {
+      erp_id = '2701020003',
+      goods_type = '皮肤',
+      goods_name = '【装扮】糖月 【迷你世界】 官方直充',
+      item_id1 = 27546,
+      item_num1 = 1,
+    },
   },
 }

@@ -3,7 +3,7 @@
   "subdir": "visual",
   "file_count": 403,
   "unique_md5": 398,
-  "total_bytes": 13436044,
+  "total_bytes": 13441934,
   "files": {
     "AIsystem": {
       "md5": "e8b3e168e5b5685b",
@@ -986,9 +986,9 @@
       "size": 990
     },
     "Act_PopView": {
-      "md5": "08b881a9dc16af88",
+      "md5": "0df5dcd385269d30",
       "path": "visual/Act_PopView.lua",
-      "size": 14966
+      "size": 16995
     },
     "Act_Sift": {
       "md5": "82501eef66d05d11",
@@ -1001,14 +1001,14 @@
       "size": 21396
     },
     "Act_Welfare": {
-      "md5": "fc7e0bd6a872371d",
+      "md5": "6c0d8a588f72ec09",
       "path": "visual/Act_Welfare.lua",
-      "size": 19212
+      "size": 19218
     },
     "ActivityCenter": {
-      "md5": "a63eefe8d4f3f761",
+      "md5": "4beffb0032a5e4be",
       "path": "visual/ActivityCenter.lua",
-      "size": 24152
+      "size": 24155
     },
     "ActivityCenterTask": {
       "md5": "060fcdd8d9a419ba",
@@ -1131,7 +1131,7 @@
       "size": 200036
     },
     "FriendDiaryCfg": {
-      "md5": "a745c349cf1631ec",
+      "md5": "d2375bc269485315",
       "path": "visual/FriendDiaryCfg.lua",
       "size": 6472
     },
@@ -1156,9 +1156,9 @@
       "size": 5766
     },
     "GameLobby": {
-      "md5": "ac3490c9d9808425",
+      "md5": "8ff53b6f31c9f072",
       "path": "visual/GameLobby.lua",
-      "size": 81205
+      "size": 81040
     },
     "GiftHallTabConfig": {
       "md5": "59d0913e1005bcbd",
@@ -1291,9 +1291,9 @@
       "size": 4255
     },
     "ReviewSet": {
-      "md5": "7b0eaa947c999a4e",
+      "md5": "56faa4525066e638",
       "path": "visual/ReviewSet.lua",
-      "size": 25
+      "size": 115
     },
     "SensitiveWordsReplace": {
       "md5": "bac0a98891b5a52f",
@@ -1461,9 +1461,9 @@
       "size": 280548
     },
     "bilibili_shop": {
-      "md5": "9f59b27234e76a36",
+      "md5": "03bb7ad39e7ca94b",
       "path": "visual/bilibili_shop.lua",
-      "size": 175437
+      "size": 176215
     },
     "bp_gift_box": {
       "md5": "5bd01ae122a2a83b",
@@ -1556,9 +1556,9 @@
       "size": 62399
     },
     "doudian_shop": {
-      "md5": "9f59b27234e76a36",
+      "md5": "03bb7ad39e7ca94b",
       "path": "visual/doudian_shop.lua",
-      "size": 175437
+      "size": 176215
     },
     "douyin_shop": {
       "md5": "b5c71a208e0814f6",
@@ -1686,9 +1686,9 @@
       "size": 14
     },
     "ks_shop": {
-      "md5": "9f59b27234e76a36",
+      "md5": "03bb7ad39e7ca94b",
       "path": "visual/ks_shop.lua",
-      "size": 175437
+      "size": 176215
     },
     "launch_page": {
       "md5": "a683105708477c9e",
@@ -1816,9 +1816,9 @@
       "size": 17
     },
     "pay_black_list": {
-      "md5": "f8c55c5b980fc205",
+      "md5": "2b059c36fd010b48",
       "path": "visual/pay_black_list.lua",
-      "size": 718
+      "size": 755
     },
     "pc_validation": {
       "md5": "4d73aa9fe9f3ca9a",
@@ -1826,9 +1826,9 @@
       "size": 2727
     },
     "pdd_shop": {
-      "md5": "9f59b27234e76a36",
+      "md5": "03bb7ad39e7ca94b",
       "path": "visual/pdd_shop.lua",
-      "size": 175437
+      "size": 176215
     },
     "platformLevel": {
       "md5": "5fbd14bd6b6466f9",
@@ -1961,9 +1961,9 @@
       "size": 9560
     },
     "tb_shop": {
-      "md5": "9f59b27234e76a36",
+      "md5": "03bb7ad39e7ca94b",
       "path": "visual/tb_shop.lua",
-      "size": 175437
+      "size": 176215
     },
     "test": {
       "md5": "1b9aefb00fcb7fde",

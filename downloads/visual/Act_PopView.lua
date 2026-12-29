@@ -3,6 +3,64 @@
   popViews = {
     {
       baseInfo = {
+        id = 204627,
+        name = '270102直播日历',
+        cd = 86400,
+        pic_url = 'https://webpicture.mini1.cn/20261229/18203338f39871-d1e6-5624-27e5-884cd569d18e.png',
+        action = 31,
+        task_conditions = {
+          {
+            key = 'onlyNewUser',
+            value = '0',
+          },
+          {
+            key = 'priorityLevel',
+            value = '1',
+          },
+          {
+            key = 'frequency',
+            value = '1',
+          },
+        },
+        sort = 1,
+        task_conditions_new = {
+          frequency = '1',
+          onlyNewUser = '0',
+          priorityLevel = 1,
+        },
+        isExtLink = '1',
+        type = '1',
+        action_select = {
+          name = '日历预约',
+          id = 110214,
+          vParam = '{fail_tips="权限开启失败",set_dlg=true,set_tips="权限未开启，请授权设置",data={list={{sTime="2027-01-02 17:30:00",eTime="2027-01-02 21:30:00",title="[迷你派对集结]直播",desc="【红魔雅米】全网直播间首发，限时特惠价19.9元（原价36.8元）！更多新年氛围装扮一次返场过元旦！",remind=10}},fail_tips="日历预约失败",success_tips="[迷你派对集结]直播预约已成功添加，请记得打开手机日历的提醒通知功能，避免错过重要事项。"}}',
+          status = '1',
+          _id = 'qQ1QYW2vaVvJ4bDfmaIQp',
+        },
+        number = 1,
+      },
+      ctrlInfo = {
+        {
+          key = 'start_time',
+          value = '2024-05-28 19:00:00',
+        },
+        {
+          key = 'end_time',
+          value = '2024-05-28 23:59:59',
+        },
+        {
+          key = 'version_min',
+          value = '1.36.0',
+        },
+      },
+      ctrlInfo_new = {
+        start_time = 1798542000000,
+        end_time = 1798560000000,
+        apiids_no = '7,30,88,24,901,58,97,100,101,121,122,109,199,399,123,124,110,127,126,125,102,410,112,113,128,402,129,116,117,118,114,119,130,131,132,150,115,120,133,134,135,151,111',
+      },
+    },
+    {
+      baseInfo = {
         id = 204626,
         name = '快手活动',
         cd = 84600,
@@ -351,7 +409,7 @@
       },
       ctrlInfo_new = {
         start_time = 1798473600000,
-        end_time = 1798560000000,
+        end_time = 1798542000000,
         version_min = '1.62.0',
       },
     },
