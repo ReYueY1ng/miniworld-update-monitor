@@ -221,7 +221,7 @@
           baseInfo = {
             id = 50532,
             weight = 1,
-            title = '【萌趣杯】迷你派对赛：依诺首播回归！',
+            title = '【萌趣杯】迷你派对赛：围观18位主播欢乐开战！',
             name = '快手',
             giftType = 0,
             jump = {
@@ -255,69 +255,19 @@
           ctrlInfo = {
             {
               key = 'start_time',
-              value = '2026-12-26 00:00:00',
+              value = '2026-12-29 00:00:00',
             },
             {
               key = 'end_time',
-              value = '2026-12-28 23:59:59',
+              value = '2027-01-10 23:59:59',
             },
             {
               key = 'close_time',
-              value = '2026-12-28 23:59:59',
+              value = '2027-01-10 23:59:59',
             },
             {
               key = 'apiids_no',
               value = '7,12,13,21,36,100,101,121,122,109,199,399,123,124,110,127,126,125,102,410,112,113,128,402,129,116,117,118,114,119,130,131,132',
-            },
-          },
-        },
-        {
-          baseInfo = {
-            id = 50529,
-            weight = 1,
-            title = '快手使用合剪模板制作视频，一键发布赢好礼！',
-            name = '快手雪宝',
-            giftType = 0,
-            jump = {
-              action_txt = '前往参加',
-              action_url = 'https://ppg.viviv.com/doodle/ScrzAgPQ.html?uni_src=ZUJVPX&layoutType=4&noBackNavi=true&openBrowser=1',
-              need_press_action = 1,
-              action = 99,
-            },
-            task = {
-              repeat_task = {
-                cd = 1,
-                time = 1,
-                max = 10000,
-                gift_add_up = 0,
-              },
-              task_conditions = {
-                {
-                  key = 'login_day',
-                  value = '0',
-                },
-              },
-            },
-            gift = {
-              {
-                id = 12963,
-                idOutMap = 12963,
-                num = 1,
-              },
-            },
-          },
-          ctrlInfo = {
-            {
-              key = 'start_time',
-              value = '2026-11-27 00:00:00',
-            },
-            {
-              key = 'end_time',
-              value = '2026-12-28 23:59:59',
-            },
-            {
-              key = 'close_time',
-              value = '2026-12-28 23:59:59',
             },
           },
         },

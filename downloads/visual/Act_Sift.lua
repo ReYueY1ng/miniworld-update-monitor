@@ -13,7 +13,7 @@
           tag_color = 0,
         },
         button = {
-          time = '依诺首播回归迷你',
+          time = '【萌趣杯】迷你派对赛，欢乐一触即发!',
           action_txt = '前往了解',
           newJmpBtn = {
             name = '外链',
@@ -24,7 +24,7 @@
           },
         },
         image = {
-          pic2 = 'https://webpicture.mini1.cn/20261226/10464155140f62-b532-ad87-4cbd-6d8650055c3b.jpg',
+          pic2 = 'https://webpicture.mini1.cn/20261229/113907f7f9b74b-e42d-9284-6b20-6935b26c592a.jpg',
           check_size = 0,
           newJmpImg = {
             name = '外链',
@@ -43,61 +43,11 @@
         },
         {
           key = 'end_time',
-          value = '2026/12/28 23:59:59',
+          value = '2027/01/10 23:59:59',
         },
         {
           key = 'apiids_no ',
           value = '7,12,13,21,36,100,101,121,122,109,199,399,123,124,110,127,126,125,102,410,112,113,128,402,129,116,117,118,114,119,130,131,132',
-        },
-      },
-    },
-    {
-      baseInfo = {
-        id = 302626,
-        weight = 5,
-        title = '雪宝快手活动',
-        red_day = 0,
-        isExtLink = 1,
-        tag = {
-          tag_txt = 0,
-          tag_color = 0,
-        },
-        button = {
-          time = '使用合剪制作视频发布赢好礼！',
-          action_txt = '前往了解',
-          newJmpBtn = {
-            name = '外链',
-            id = 110204,
-            vParam = '{url = "https://ppg.viviv.com/doodle/ScrzAgPQ.html?uni_src=ZUJVPX&layoutType=4&noBackNavi=true&openBrowser=1"}',
-            status = '1',
-            _id = 'DmbYgazuSo06PHvocJKly',
-          },
-        },
-        image = {
-          pic2 = 'https://webpicture.mini1.cn/20261127/113945745954ca-f3c0-f3eb-26bd-1a1a474bdba5.jpg',
-          check_size = 0,
-          newJmpImg = {
-            name = '外链',
-            id = 110204,
-            vParam = '{url = "https://ppg.viviv.com/doodle/ScrzAgPQ.html?uni_src=ZUJVPX&layoutType=4&noBackNavi=true&openBrowser=1"}',
-            status = '1',
-            _id = 'DmbYgazuSo06PHvocJKly',
-          },
-        },
-        contents = {},
-      },
-      ctrlInfo = {
-        {
-          key = 'start_time',
-          value = '2026/11/27 00:00:00',
-        },
-        {
-          key = 'end_time',
-          value = '2026/12/28 23:59:59',
-        },
-        {
-          key = 'apiids_no ',
-          value = '7,12,13,21,36,6,100,101,121,122,109,199,399,123,124,110,127,126,125,102,410,112,113,128,402,129,116,117,118,114,119,130,131,132',
         },
       },
     },
@@ -189,42 +139,6 @@
         {
           key = 'apiids_no',
           value = '6,7,97,58,100,101,121,122,109,199,399,123,124,110,127,126,125,102,410,112,113,128,402,129,116,117,118,114,119,130,131,132',
-        },
-      },
-    },
-    {
-      baseInfo = {
-        id = 101276,
-        weight = 5,
-        title = '游戏问卷',
-        red_day = 0,
-        isExtLink = 1,
-        tag = {
-          tag_txt = 0,
-          tag_color = 0,
-        },
-        button = {
-          time = '《迷你世界》玩法偏好调研',
-          action_txt = '点击参与',
-          action_button = 99,
-          action_url = 'https://h5.mini1.cn/act/c5m/mnw_questionnaire/odb73dda73ien7zx/index.html?openbrowser=3',
-        },
-        image = {
-          pic2 = 'https://webpicture.mini1.cn/20240201/180220f38a0722-b68f-cc2b-65ef-15e0f1eca1b5.jpg',
-          check_size = 0,
-          action_pic = 99,
-          pic_url = 'https://h5.mini1.cn/act/c5m/mnw_questionnaire/odb73dda73ien7zx/index.html?openbrowser=3',
-        },
-        contents = {},
-      },
-      ctrlInfo = {
-        {
-          key = 'start_time',
-          value = '2026/05/13 00:00:00',
-        },
-        {
-          key = 'end_time',
-          value = '2026/12/28 23:59:00',
         },
       },
     },

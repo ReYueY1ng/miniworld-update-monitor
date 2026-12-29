@@ -3476,7 +3476,7 @@
       id = 14001,
       name = '热门小游戏',
       type = 14,
-      helpContent = '点击小游戏卡片或者开始按钮将运行迷你小游戏。',
+      helpContent = '小游戏目前正在灰度测试，只有部分玩家可见。点击小游戏卡片或者开始按钮将运行迷你小游戏。',
       RptCardID = 'H5_GAME_CARD',
       thirdTabs = {
         {

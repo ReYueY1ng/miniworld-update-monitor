@@ -3,7 +3,7 @@
   "subdir": "visual",
   "file_count": 403,
   "unique_md5": 398,
-  "total_bytes": 13437837,
+  "total_bytes": 13436044,
   "files": {
     "AIsystem": {
       "md5": "e8b3e168e5b5685b",
@@ -101,9 +101,9 @@
       "size": 3277
     },
     "ActCt_13": {
-      "md5": "2c07a5f4444e80dc",
+      "md5": "b5b5e1ce57103dd0",
       "path": "visual/ActCt_13.lua",
-      "size": 3355
+      "size": 3777
     },
     "ActCt_14": {
       "md5": "9b53efea9857434e",
@@ -986,14 +986,14 @@
       "size": 990
     },
     "Act_PopView": {
-      "md5": "d895d6fedf166148",
+      "md5": "08b881a9dc16af88",
       "path": "visual/Act_PopView.lua",
-      "size": 14354
+      "size": 14966
     },
     "Act_Sift": {
-      "md5": "08bef502ce508713",
+      "md5": "82501eef66d05d11",
       "path": "visual/Act_Sift.lua",
-      "size": 7622
+      "size": 5064
     },
     "Act_SummerMenu": {
       "md5": "d0443a2fc66f5ee4",
@@ -1001,14 +1001,14 @@
       "size": 21396
     },
     "Act_Welfare": {
-      "md5": "4778238ea0be8fba",
+      "md5": "fc7e0bd6a872371d",
       "path": "visual/Act_Welfare.lua",
-      "size": 20593
+      "size": 19212
     },
     "ActivityCenter": {
-      "md5": "5a4c1a58b7dd1aa3",
+      "md5": "a63eefe8d4f3f761",
       "path": "visual/ActivityCenter.lua",
-      "size": 23779
+      "size": 24152
     },
     "ActivityCenterTask": {
       "md5": "060fcdd8d9a419ba",
@@ -1156,9 +1156,9 @@
       "size": 5766
     },
     "GameLobby": {
-      "md5": "ee1fbd7154c89238",
+      "md5": "ac3490c9d9808425",
       "path": "visual/GameLobby.lua",
-      "size": 81142
+      "size": 81205
     },
     "GiftHallTabConfig": {
       "md5": "59d0913e1005bcbd",
@@ -1831,9 +1831,9 @@
       "size": 175437
     },
     "platformLevel": {
-      "md5": "c5286bdf7aeef4c3",
+      "md5": "5fbd14bd6b6466f9",
       "path": "visual/platformLevel.lua",
-      "size": 54082
+      "size": 54719
     },
     "posting_lottery": {
       "md5": "9aa317cf4d06ee47",
@@ -1886,9 +1886,9 @@
       "size": 6761
     },
     "risk_account_cfg": {
-      "md5": "22a8b3b21c2ab024",
+      "md5": "6f48b35833cb4395",
       "path": "visual/risk_account_cfg.lua",
-      "size": 135
+      "size": 160
     },
     "setting": {
       "md5": "b795a31ae5e8f64d",
@@ -1976,9 +1976,9 @@
       "size": 41
     },
     "testuse": {
-      "md5": "771e5fca6f8d2d92",
+      "md5": "887d702fff6b2772",
       "path": "visual/testuse.lua",
-      "size": 340
+      "size": 354
     },
     "title_manager": {
       "md5": "181231ad9cdaecd6",

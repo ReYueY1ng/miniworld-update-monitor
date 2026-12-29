@@ -1,6 +1,23 @@
 {
   template = {
     {
+      id = 'ActCt_13_31',
+      act_ctrl = {
+        switch = 1,
+        version_min = '1.62.0',
+        startTime = 1798446307000,
+        endTime = 1799596799000,
+      },
+      btn_cfg = {
+        isOpen = 1,
+        btn_pos = 2,
+        btn_name = '前往参加',
+        btn_color = 2,
+        jump = '99',
+        param1 = 's4_https://h5.mini1.cn/act/c5m/mengqu-cub/?portrait=1&openbrowser=3',
+      },
+    },
+    {
       id = 'ActCt_13_30',
       act_ctrl = {
         switch = 1,

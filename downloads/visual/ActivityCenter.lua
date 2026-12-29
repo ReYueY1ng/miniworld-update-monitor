@@ -95,6 +95,16 @@
       title = '活动',
       menu2 = {
         {
+          sort = 8,
+          title = '2027萌趣杯应援',
+          desc = '迷你派对赛，开始啦！',
+          bgUrl = 'https://webpicture.mini1.cn/20261228/16013882404279-4dba-24b9-ef40-809ba52a4b8f.jpg',
+          act_template = '13',
+          actid = 'ActCt_13_31',
+          remarks = '2026-12-28 至2027-01-10',
+          bubble = {},
+        },
+        {
           sort = 3,
           title = '双姝乐宴',
           desc = '双姝乐宴,琴曲共藏',

@@ -3,7 +3,7 @@
   "subdir": "config",
   "file_count": 94,
   "unique_md5": 93,
-  "total_bytes": 26134038,
+  "total_bytes": 26134098,
   "files": {
     "7k7k": {
       "md5": "fb936bb06f8ebb65",
@@ -301,9 +301,9 @@
       "size": 166663
     },
     "mini_studio": {
-      "md5": "79629c773cd2419f",
+      "md5": "15e04ee5f3aed58a",
       "path": "config/mini_studio.lua",
-      "size": 27515
+      "size": 27527
     },
     "minidian_config": {
       "md5": "73b50e881412a482",
@@ -456,9 +456,9 @@
       "size": 111015
     },
     "version": {
-      "md5": "8022b95c998c12a0",
+      "md5": "375240634c1c7af6",
       "path": "config/version.lua",
-      "size": 204312
+      "size": 204332
     },
     "version2": {
       "md5": "82553c3f84ce75e6",
@@ -471,9 +471,9 @@
       "size": 6297098
     },
     "version_sec": {
-      "md5": "9bb152ac6169189d",
+      "md5": "347383a2cceaf313",
       "path": "config/version_sec.lua",
-      "size": 272430
+      "size": 272458
     }
   }
 }
