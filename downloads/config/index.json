@@ -3,7 +3,7 @@
   "subdir": "config",
   "file_count": 94,
   "unique_md5": 93,
-  "total_bytes": 26135571,
+  "total_bytes": 26135561,
   "files": {
     "7k7k": {
       "md5": "fb936bb06f8ebb65",
@@ -306,9 +306,9 @@
       "size": 27584
     },
     "minidian_config": {
-      "md5": "73b50e881412a482",
+      "md5": "135d77f917420b5e",
       "path": "config/minidian_config.lua",
-      "size": 131343
+      "size": 131333
     },
     "minidian_lottery": {
       "md5": "d6fb0b05cc95ce97",
@@ -456,7 +456,7 @@
       "size": 111015
     },
     "version": {
-      "md5": "debd530fd594e54a",
+      "md5": "033933e75e6a4060",
       "path": "config/version.lua",
       "size": 204417
     },
@@ -471,7 +471,7 @@
       "size": 6297098
     },
     "version_sec": {
-      "md5": "985706b6e387163c",
+      "md5": "4644a4d965df99d9",
       "path": "config/version_sec.lua",
       "size": 272570
     }

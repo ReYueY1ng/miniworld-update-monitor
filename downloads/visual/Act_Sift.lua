@@ -53,6 +53,58 @@
     },
     {
       baseInfo = {
+        id = 101422,
+        weight = 5,
+        title = '直播预告',
+        red_day = 0,
+        isExtLink = 1,
+        tag = {
+          tag_txt = 0,
+          tag_color = 0,
+        },
+        button = {
+          time = '本周六17:30，一起来直播间欢度元旦！',
+          action_txt = '前往了解',
+          action_button = 99,
+          newJmpBtn = {
+            name = '动态详情页',
+            vParam = '{tab = 1,childTab = 1,openId = "1109_1798600234"}',
+            status = '1',
+            id = 110300,
+            _id = 'BULnbW42PGLYddaLW2SeX',
+          },
+        },
+        image = {
+          pic2 = 'https://webpicture.mini1.cn/20261230/182957aeaa245f-2bc9-93de-537a-71ee9f698a8f.jpg',
+          check_size = 0,
+          action_pic = 99,
+          newJmpImg = {
+            name = '动态详情页',
+            vParam = '{tab = 1,childTab = 1,openId = "1109_1798600234"}',
+            status = '1',
+            id = 110300,
+            _id = 'BULnbW42PGLYddaLW2SeX',
+          },
+        },
+        contents = {},
+      },
+      ctrlInfo = {
+        {
+          key = 'start_time',
+          value = '2026/12/30 17:32:00',
+        },
+        {
+          key = 'end_time',
+          value = '2027/01/02 21:30:00',
+        },
+        {
+          key = 'apiids_no',
+          value = '97,58,7,6',
+        },
+      },
+    },
+    {
+      baseInfo = {
         id = 302608,
         weight = 5,
         title = '官版社区',

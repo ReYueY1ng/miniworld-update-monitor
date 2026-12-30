@@ -3,6 +3,153 @@
   popViews = {
     {
       baseInfo = {
+        id = 204636,
+        name = '38元迷你币',
+        cd = 86400,
+        pic_url = 'https://webpicture.mini1.cn/20261111/1740593581ff63-75a5-4767-04aa-29635fda89ac.png',
+        action = 31,
+        task_conditions = {
+          {
+            key = 'onlyNewUser',
+            value = '0',
+          },
+          {
+            key = 'priorityLevel',
+            value = '1',
+          },
+          {
+            key = 'frequency',
+            value = '1',
+          },
+        },
+        sort = 1,
+        task_conditions_new = {
+          frequency = '1',
+          onlyNewUser = '0',
+          priorityLevel = 1,
+        },
+        isExtLink = '1',
+        type = '1',
+        action_select = {
+          name = '外链',
+          id = 110204,
+          vParam = '{url = "https://v.douyin.com/TPXGRYsz_-M/?openBrowser=1"}',
+          status = '1',
+          _id = 'DmbYgazuSo06PHvocJKly',
+        },
+        number = 1,
+      },
+      ctrlInfo = {
+        {
+          key = 'start_time',
+          value = '2024-05-28 19:00:00',
+        },
+        {
+          key = 'end_time',
+          value = '2024-05-28 23:59:59',
+        },
+        {
+          key = 'version_min',
+          value = '1.36.0',
+        },
+      },
+      ctrlInfo_new = {
+        start_time = 1798646400000,
+        end_time = 1798675200000,
+        apiids_no = '7,88,24,30,901,58,97,6,5',
+      },
+    },
+    {
+      baseInfo = {
+        id = 204635,
+        name = '打工地图',
+        cd = 86400,
+        pic_url = 'https://webpicture.mini1.cn/20261226/1908522a57ac07-3e25-2344-baf0-5268ec65b132.png',
+        task_conditions = {},
+        sort = 1,
+        task_conditions_new = {
+          frequency = '1',
+          onlyNewUser = '0',
+          priorityLevel = 3,
+        },
+        isExtLink = '1',
+        type = '1',
+        number = 1,
+        action_select = {
+          name = '地图模板118（新）',
+          id = 100044,
+          status = '1',
+          _id = 'ZQ8j8hKIqRj696ESyae7m',
+        },
+      },
+      ctrlInfo = {},
+      ctrlInfo_new = {
+        start_time = 1798628400000,
+        end_time = 1798646400000,
+        version_min = '1.62.0',
+        apiids = '1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,47,49,50,100,101,200,999,121,122,109,53,99,51,199,399,123,60,302,61,22,24,345,69,124,65,64,71,74,62,303,73,72,70,68,67,66,63,75,110,127,126,125,85,86,89,76,102,410,112,113,90,77,78,128,402,79,87,129,91,80,54,81,116,82,83,84,88,92,93,94,299,117,118,95,96,97,52,114,all,55,56,57,58,992,119,59,28,991,130,131,132,901,983,150,198,197,196,115,120,133,134,135,151,500,201,998,111,993,180,181,182,103,136',
+      },
+    },
+    {
+      baseInfo = {
+        id = 204634,
+        name = '0102直播预热',
+        cd = 86400,
+        pic_url = 'https://webpicture.mini1.cn/20261230/183648c685f189-10b3-4b11-7f57-488ff06d813b.png',
+        action = 31,
+        task_conditions = {
+          {
+            key = 'onlyNewUser',
+            value = '0',
+          },
+          {
+            key = 'priorityLevel',
+            value = '1',
+          },
+          {
+            key = 'frequency',
+            value = '1',
+          },
+        },
+        sort = 2,
+        task_conditions_new = {
+          frequency = '1',
+          onlyNewUser = '0',
+          priorityLevel = 1,
+        },
+        isExtLink = '1',
+        type = '1',
+        action_select = {
+          name = '动态详情页',
+          vParam = '{tab = 1,childTab = 1,openId = "1109_1798600234"}',
+          status = '1',
+          id = 110300,
+          _id = 'BULnbW42PGLYddaLW2SeX',
+        },
+        number = 1,
+      },
+      ctrlInfo = {
+        {
+          key = 'start_time',
+          value = '2024-05-28 19:00:00',
+        },
+        {
+          key = 'end_time',
+          value = '2024-05-28 23:59:59',
+        },
+        {
+          key = 'version_min',
+          value = '1.36.0',
+        },
+      },
+      ctrlInfo_new = {
+        start_time = 1798628400000,
+        end_time = 1798646400000,
+        apiids_no = '7,30,88,24,901,58,97,100,101,121,122,109,199,399,123,124,110,127,126,125,102,410,112,113,128,402,129,116,117,118,114,119,130,131,132,150,115,120,133,134,135,151,111',
+      },
+    },
+    {
+      baseInfo = {
         id = 204633,
         name = '搭配赛',
         cd = 86400,

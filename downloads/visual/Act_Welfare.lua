@@ -362,7 +362,68 @@
         title = '直播高版本',
         isExtLink = 1,
       },
-      children = {},
+      children = {
+        {
+          baseInfo = {
+            id = 50512,
+            weight = 0,
+            title = '本周六：元气【红魔雅米】直播间首发限时19.9元！',
+            name = '直播预告',
+            giftType = 0,
+            jump = {
+              action_txt = '前往了解',
+              need_press_action = 1,
+              action = 99,
+              action_select = {
+                name = '动态详情页',
+                vParam = '{tab = 1,childTab = 1,openId = "1109_1798600234"}',
+                status = '1',
+                id = 110300,
+                _id = 'BULnbW42PGLYddaLW2SeX',
+              },
+            },
+            task = {
+              repeat_task = {
+                cd = 1,
+                time = 1,
+                max = 100000,
+                gift_add_up = 0,
+              },
+              task_conditions = {
+                {
+                  key = 'login_day',
+                  value = '0',
+                },
+              },
+            },
+            gift = {
+              {
+                id = 12963,
+                num = 1,
+                idOutMap = 12963,
+              },
+            },
+          },
+          ctrlInfo = {
+            {
+              key = 'start_time',
+              value = '2026-12-30 00:00:00',
+            },
+            {
+              key = 'end_time',
+              value = '2027-01-02 21:30:00',
+            },
+            {
+              key = 'close_time',
+              value = '2027-01-02 21:30:00',
+            },
+            {
+              key = 'apiids_no',
+              value = '97,58,7,6',
+            },
+          },
+        },
+      },
     },
     {
       baseInfo = {
