@@ -15,7 +15,7 @@
     "config": {
       "map": {
         "mini_studio": "a50744f1faf55ddf",
-        "version_sec": "985706b6e387163c",
+        "version_sec": "4644a4d965df99d9",
         "start_notice": "9d9782bc6751409a",
         "role_skill_config": "da5a05b301322260",
         "business_advert_config": "9e2311ebf5be4995",
@@ -26,7 +26,7 @@
         "business_def": "8876700abe07de05",
         "HomeTraderDef_xls": "0b62e1e531846922",
         "HomeItemDef_xls": "deb3d02e9375987c",
-        "version": "debd530fd594e54a",
+        "version": "033933e75e6a4060",
         "HomeTaskDef_xls": "c035fe3550952587",
         "PetSkillPackDef_xls": "004b77eeae32b915",
         "HomePrayOpenDef_xls": "97ef946bcec82c68",
@@ -50,7 +50,7 @@
         "HomeFarmDef_xls": "e8a8e0b370d017dd",
         "title_config": "af8eb8b21914ddfb",
         "HomePackDef_xls": "eeeb55b1ba2b5224",
-        "minidian_config": "73b50e881412a482",
+        "minidian_config": "135d77f917420b5e",
         "trigger_config": "e19866e4793fe75b",
         "HomeItemUnlockAwardDef_xls": "b045d78e1faa4dfd",
         "qq_yellow": "e04361d456591ce2",
