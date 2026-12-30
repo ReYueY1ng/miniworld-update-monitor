@@ -44,7 +44,7 @@
 (5)寻梦碎片若干：70%]],
       ctrl_cfg = {
         startTime = 1796954400000,
-        endTime = 1799027940000,
+        endTime = 1801706340000,
         version_max = '1.99.0',
         version_min = '1.61.0',
       },

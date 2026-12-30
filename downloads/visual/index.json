@@ -3,7 +3,7 @@
   "subdir": "visual",
   "file_count": 403,
   "unique_md5": 398,
-  "total_bytes": 13441934,
+  "total_bytes": 13438608,
   "files": {
     "AIsystem": {
       "md5": "e8b3e168e5b5685b",
@@ -986,9 +986,9 @@
       "size": 990
     },
     "Act_PopView": {
-      "md5": "0df5dcd385269d30",
+      "md5": "5e615ebc1ad47754",
       "path": "visual/Act_PopView.lua",
-      "size": 16995
+      "size": 13669
     },
     "Act_Sift": {
       "md5": "82501eef66d05d11",
@@ -1696,7 +1696,7 @@
       "size": 18568
     },
     "lightchase_dreams": {
-      "md5": "9e8814e86a94d33f",
+      "md5": "604fe4ca9db4c622",
       "path": "visual/lightchase_dreams.lua",
       "size": 46788
     },
