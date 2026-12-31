@@ -51,14 +51,14 @@ python3 monitor.py --game-host off --baseline baseline.json --state state.json -
 默认开启；`--no-download` 只监控不下载，`--download-dir PATH` 改目录（默认 `downloads/`）。
 
 - **配置**：`get_cf_info` 中所有 16 位 md5 项按**名称**保存为 `downloads/config/<名称>.lua`（`_speed_zip_` 这类 zip 内容存为 `.zip`）；`configIndex` 引用的 ~403 个 visual config 按名称保存为 `downloads/visual/<名称>.lua`。名称→md5/路径/大小的映射在对应目录的 `index.json`。下载后校验完整 md5 以 16 位 md5 开头；已存在且校验通过的同名文件跳过（缓存）。
-  - `configIndex` 与 `_speed_zip_` 的 md5 会在多个后端间轮换，文件仍下载到 `downloads/config/`，但不写入索引/提交（`.gitignore`），避免每 8 小时产生无意义 diff；`configIndex` 每轮实时拉取用于 hotfix 选择。
+  - `configIndex` 与 `_speed_zip_` 的 md5 会在多个后端间轮换，文件仍下载到 `downloads/config/`，但不写入索引/提交（`.gitignore`），避免每 6 小时产生无意义 diff；`configIndex` 每轮实时拉取用于 hotfix 选择。
 - **Lua hotfix**：按 `configIndex` 选中的 `version2_<major.minor>` 保存为 `downloads/hotfix/<名称>.lua`（本机 1.62.0 → `downloads/hotfix/version2_1.62.lua`）；`version.patch` 有匹配条目时下载 `downloads/hotfix/version_patch/<fn>/index.json` 与各 `<m>` 补丁文件；索引在 `downloads/hotfix/index.json`。
 - **不下载**：游戏本体（启动器补丁 zip、7z、DLL）与 pkg（整包及 `patch_*.pkg`）；`serverBQ64.zip`、`md5filesdata64.dat` 等清单只在内存中读取，不落盘。
 - `downloads/` 会随仓库一起提交（适合放到 GitHub 看 diff）；`state.json` 含已签名请求 URL（带 token），已列入 `.gitignore`，不要提交。
 
 ## GitHub Actions
 
-`.github/workflows/monitor.yml` 每 8 小时跑一次（`0 */8 * * *`），也支持手动 `workflow_dispatch`：
+`.github/workflows/monitor.yml` 每 6 小时跑一次（`0 */6 * * *`），也支持手动 `workflow_dispatch`：
 
 1. 运行 `monitor.py --game-host off --baseline baseline.json --state state.json --state-public`；
 2. 有下载变化时提交并 push `downloads/`；
