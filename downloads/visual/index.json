@@ -3,7 +3,7 @@
   "subdir": "visual",
   "file_count": 403,
   "unique_md5": 398,
-  "total_bytes": 13446005,
+  "total_bytes": 13438971,
   "files": {
     "AIsystem": {
       "md5": "e8b3e168e5b5685b",
@@ -56,7 +56,7 @@
       "size": 2471
     },
     "ActCt_108": {
-      "md5": "201ce5c233b288e2",
+      "md5": "6bbae943e15fec01",
       "path": "visual/ActCt_108.lua",
       "size": 7246
     },
@@ -986,9 +986,9 @@
       "size": 990
     },
     "Act_PopView": {
-      "md5": "c07509638448e9b4",
+      "md5": "78bb1de7229001a0",
       "path": "visual/Act_PopView.lua",
-      "size": 17943
+      "size": 12253
     },
     "Act_Sift": {
       "md5": "21f9ed32fa09af51",
@@ -1006,7 +1006,7 @@
       "size": 20863
     },
     "ActivityCenter": {
-      "md5": "47b938c44fbd73e8",
+      "md5": "28af77cbfc22da4a",
       "path": "visual/ActivityCenter.lua",
       "size": 24164
     },
@@ -1381,7 +1381,7 @@
       "size": 153
     },
     "activity": {
-      "md5": "7b500f018d980d2a",
+      "md5": "495e61afd0256eb1",
       "path": "visual/activity.lua",
       "size": 149637
     },
@@ -1526,7 +1526,7 @@
       "size": 3
     },
     "crystal_treasures": {
-      "md5": "6b727b3db71525ed",
+      "md5": "99225ef442339cf0",
       "path": "visual/crystal_treasures.lua",
       "size": 95259
     },
@@ -1776,9 +1776,9 @@
       "size": 1528
     },
     "minidou_lottery": {
-      "md5": "8b0eb49fbdde7e62",
+      "md5": "1f92c8556137251d",
       "path": "visual/minidou_lottery.lua",
-      "size": 17294
+      "size": 15950
     },
     "miniwordWeb": {
       "md5": "c305d1a65b03342a",

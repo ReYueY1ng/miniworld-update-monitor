@@ -4,7 +4,7 @@
       aid = 10,
       ctrl_cfg = {
         startTime = 1798682400000,
-        endTime = 1777478399000,
+        endTime = 1809014399000,
         version_min = '1.62.0',
       },
       lottery_cfg = {

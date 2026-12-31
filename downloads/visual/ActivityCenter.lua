@@ -105,7 +105,7 @@
           bubble = {},
         },
         {
-          sort = 3,
+          sort = 4,
           title = '双姝乐宴',
           desc = '双姝乐宴,琴曲共藏',
           bgUrl = 'https://webpicture.mini1.cn/20261224/114223843bdc92-f9c8-2e1a-dce1-07bbc323b22d.jpg',
@@ -115,7 +115,7 @@
           bubble = {},
         },
         {
-          sort = 3,
+          sort = 4,
           title = '琉雾幻香梦',
           desc = '拼团抽取限定皮肤',
           bgUrl = 'https://webpicture.mini1.cn/20261223/152457dcec8fce-c67f-5b5e-bfe2-d99a1abff9f4.jpg',
@@ -166,7 +166,7 @@
         {
           act_template = '106',
           actid = 'ActCt_106_6',
-          sort = 1,
+          sort = 2,
           title = '2027冬季赛',
           desc = '跑酷!冻手不冻脚',
           remarks = '12.22-1.31',
@@ -183,7 +183,7 @@
           bubble = {},
         },
         {
-          sort = 4,
+          sort = 1,
           title = '迷你币折扣',
           desc = '超值限时优惠',
           bgUrl = 'https://webpicture.mini1.cn/20261111/174235d02edcb4-8e8e-a1eb-7b51-03d67a1e7238.jpg',
