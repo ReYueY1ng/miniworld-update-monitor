@@ -3,7 +3,7 @@
   "subdir": "visual",
   "file_count": 403,
   "unique_md5": 398,
-  "total_bytes": 13438971,
+  "total_bytes": 13475941,
   "files": {
     "AIsystem": {
       "md5": "e8b3e168e5b5685b",
@@ -986,9 +986,9 @@
       "size": 990
     },
     "Act_PopView": {
-      "md5": "78bb1de7229001a0",
+      "md5": "e996b2497b841d1b",
       "path": "visual/Act_PopView.lua",
-      "size": 12253
+      "size": 30980
     },
     "Act_Sift": {
       "md5": "21f9ed32fa09af51",
@@ -1006,7 +1006,7 @@
       "size": 20863
     },
     "ActivityCenter": {
-      "md5": "28af77cbfc22da4a",
+      "md5": "77aafbfe896d0b4a",
       "path": "visual/ActivityCenter.lua",
       "size": 24164
     },
@@ -1576,9 +1576,9 @@
       "size": 7413
     },
     "dynamics": {
-      "md5": "7bdaa6781a742f19",
+      "md5": "e277a364e80de5fb",
       "path": "visual/dynamics.lua",
-      "size": 291159
+      "size": 291455
     },
     "dynamics_auth_system": {
       "md5": "9227de8a90a62159",
@@ -1716,9 +1716,9 @@
       "size": 21
     },
     "mall_avt_lottery": {
-      "md5": "9b4a410e138325c8",
+      "md5": "91e3a21020b989a2",
       "path": "visual/mall_avt_lottery.lua",
-      "size": 27190
+      "size": 45137
     },
     "mall_exchange": {
       "md5": "a5498474cb4e990d",

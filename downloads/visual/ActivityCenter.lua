@@ -135,7 +135,7 @@
         },
         {
           act_template = '113',
-          actid = 'ActCt_113_1',
+          actid = 'ActCt_113_2',
           sort = 1,
           title = '探索天阙星',
           desc = '版本预告',
