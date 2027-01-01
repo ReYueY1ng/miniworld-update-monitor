@@ -57,7 +57,7 @@
             icon = 'https://webpicture.mini1.cn/20261218/1721464cb8840f-53d6-2562-fb93-a793ab157880.png',
             http = 'ActCt_113_2',
             cd = 86400,
-            start_time = 1798732800000,
+            start_time = 1798768800000,
             end_time = 1800460799000,
             version_min = '1.62.0',
           },
