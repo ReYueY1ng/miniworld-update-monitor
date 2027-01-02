@@ -423,7 +423,7 @@
       menu2 = {
         {
           sort = 0,
-          title = '官方直播预告',
+          title = '官方直播中',
           act_template = '10',
           actid = '80012',
           bubble = {},
@@ -464,7 +464,7 @@
         },
         {
           sort = 0,
-          title = '官方直播预告',
+          title = '官方直播中',
           act_template = '10',
           actid = '80009',
           bubble = {},

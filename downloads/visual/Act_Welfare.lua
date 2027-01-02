@@ -44,170 +44,7 @@
         title = '迷你豆福利',
         isExtLink = 1,
       },
-      children = {
-        {
-          baseInfo = {
-            id = 50502,
-            weight = 0,
-            title = '官方店铺福利：6.8元解锁1800迷你豆！',
-            name = '直播',
-            giftType = 0,
-            jump = {
-              action_txt = '前往购买',
-              action_url = 'https://b23.tv/LnJDFBw?openBrowser=1',
-              need_press_action = 1,
-              action = 99,
-            },
-            task = {
-              repeat_task = {
-                cd = 1,
-                time = 1,
-                max = 10000,
-                gift_add_up = 0,
-              },
-              task_conditions = {
-                {
-                  key = 'login_day',
-                  value = '0',
-                },
-              },
-            },
-            gift = {
-              {
-                id = 12851,
-                num = 1,
-                idOutMap = 12851,
-              },
-            },
-          },
-          ctrlInfo = {
-            {
-              key = 'start_time',
-              value = '2026-06-11 00:00:00',
-            },
-            {
-              key = 'end_time',
-              value = '2026-12-31 23:59:00',
-            },
-            {
-              key = 'close_time',
-              value = '2026-12-31 23:59:00',
-            },
-            {
-              key = 'apiids_no',
-              value = '7,6,97,58',
-            },
-          },
-        },
-        {
-          baseInfo = {
-            id = 50504,
-            weight = 0,
-            title = '官方店铺福利：8元解锁92迷你币（含赠12）+800迷你豆！',
-            name = '直播',
-            giftType = 0,
-            jump = {
-              action_txt = '前往购买',
-              action_url = 'https://mobile.yangkeduo.com/goods1.html?ps=Q4R6IpRCr2&openBrowser=1',
-              need_press_action = 1,
-              action = 99,
-            },
-            task = {
-              repeat_task = {
-                cd = 1,
-                time = 1,
-                max = 10000,
-                gift_add_up = 0,
-              },
-              task_conditions = {
-                {
-                  key = 'login_day',
-                  value = '0',
-                },
-              },
-            },
-            gift = {
-              {
-                id = 12851,
-                num = 1,
-                idOutMap = 12851,
-              },
-            },
-          },
-          ctrlInfo = {
-            {
-              key = 'start_time',
-              value = '2026-06-14 00:00:00',
-            },
-            {
-              key = 'end_time',
-              value = '2026-12-31 23:59:00',
-            },
-            {
-              key = 'close_time',
-              value = '2026-12-31 23:59:00',
-            },
-            {
-              key = 'apiids_no',
-              value = '7,6,97,58',
-            },
-          },
-        },
-        {
-          baseInfo = {
-            id = 50505,
-            weight = 0,
-            title = '官方店铺福利：28元解锁328迷你币（含赠48）+2800迷你豆！',
-            name = '直播',
-            giftType = 0,
-            jump = {
-              action_txt = '前往购买',
-              action_url = 'https://e.tb.cn/h.8ZI0cEyxNAbHLOG?tk=JW3ZgJBCQl9&openBrowser=1',
-              need_press_action = 1,
-              action = 99,
-            },
-            task = {
-              repeat_task = {
-                cd = 1,
-                time = 1,
-                max = 10000,
-                gift_add_up = 0,
-              },
-              task_conditions = {
-                {
-                  key = 'login_day',
-                  value = '0',
-                },
-              },
-            },
-            gift = {
-              {
-                id = 12851,
-                num = 1,
-                idOutMap = 12851,
-              },
-            },
-          },
-          ctrlInfo = {
-            {
-              key = 'start_time',
-              value = '2026-06-11 00:00:00',
-            },
-            {
-              key = 'end_time',
-              value = '2026-12-31 23:59:00',
-            },
-            {
-              key = 'close_time',
-              value = '2026-12-31 23:59:00',
-            },
-            {
-              key = 'apiids_no',
-              value = '7,6,97,58',
-            },
-          },
-        },
-      },
+      children = {},
     },
     {
       baseInfo = {
@@ -280,62 +117,7 @@
         title = '迷你币加赠',
         isExtLink = 1,
       },
-      children = {
-        {
-          baseInfo = {
-            id = 100859,
-            weight = 1,
-            title = '38元解锁：438迷你币+3800迷你豆，送迷你积分！',
-            name = '迷你币加增',
-            giftType = 0,
-            jump = {
-              action_txt = '前往购买',
-              action_url = 'https://v.douyin.com/HfvAmeS3xYU/?openBrowser=1',
-              need_press_action = 1,
-              action = 99,
-            },
-            task = {
-              repeat_task = {
-                cd = 11,
-                time = 1,
-                max = 10000,
-                gift_add_up = 0,
-              },
-              task_conditions = {
-                {
-                  key = 'login_day',
-                  value = '0',
-                },
-              },
-            },
-            gift = {
-              {
-                id = 12963,
-                idOutMap = 12963,
-                num = 1,
-              },
-            },
-          },
-          ctrlInfo = {
-            {
-              key = 'start_time',
-              value = '2026-05-01 00:00:00',
-            },
-            {
-              key = 'end_time',
-              value = '2026-12-30 23:59:59',
-            },
-            {
-              key = 'close_time',
-              value = '2026-12-30 23:59:59',
-            },
-            {
-              key = 'apiids_no',
-              value = '97,58',
-            },
-          },
-        },
-      },
+      children = {},
     },
     {
       baseInfo = {
@@ -371,16 +153,10 @@
             name = '直播预告',
             giftType = 0,
             jump = {
-              action_txt = '前往了解',
+              action_txt = '前往直播',
+              action_url = 'https://v.kuaishou.com/JR7Lk0g3?openBrowser=1',
               need_press_action = 1,
               action = 99,
-              action_select = {
-                name = '动态详情页',
-                vParam = '{tab = 1,childTab = 1,openId = "1109_1798600234"}',
-                status = '1',
-                id = 110300,
-                _id = 'BULnbW42PGLYddaLW2SeX',
-              },
             },
             task = {
               repeat_task = {

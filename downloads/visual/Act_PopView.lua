@@ -3,10 +3,10 @@
   popViews = {
     {
       baseInfo = {
-        id = 204661,
-        name = '0102直播预热',
+        id = 204663,
+        name = '0102直播中',
         cd = 86400,
-        pic_url = 'https://webpicture.mini1.cn/20261231/100556aca34e3f-9808-2dcc-2455-c4089e5e016a.png',
+        pic_url = 'https://webpicture.mini1.cn/20270102/17432258e6d3f8-302b-3825-d405-1d9fe4c79bd1.png',
         action = 31,
         task_conditions = {
           {
@@ -26,16 +26,16 @@
         task_conditions_new = {
           frequency = '1',
           onlyNewUser = '0',
-          priorityLevel = 2,
+          priorityLevel = 1,
         },
         isExtLink = '1',
         type = '1',
         action_select = {
-          name = '动态详情页',
-          vParam = '{tab = 1,childTab = 1,openId = "1109_1798600234"}',
+          name = '外链',
+          id = 110204,
+          vParam = '{url = "https://v.douyin.com/4fi_Ve2Gftg/?openBrowser=1"}',
           status = '1',
-          id = 110300,
-          _id = 'BULnbW42PGLYddaLW2SeX',
+          _id = 'DmbYgazuSo06PHvocJKly',
         },
         number = 1,
       },
@@ -54,9 +54,68 @@
         },
       },
       ctrlInfo_new = {
-        start_time = 1798887600000,
-        end_time = 1798882200000,
-        apiids_no = '7,30,88,24,901,58,97,100,101,121,122,109,199,399,123,124,110,127,126,125,102,410,112,113,128,402,129,116,117,118,114,119,130,131,132,150,115,120,133,134,135,151,111',
+        start_time = 1798883011000,
+        end_time = 1798896600000,
+        apiids_no = '7,58,97',
+      },
+    },
+    {
+      baseInfo = {
+        id = 204662,
+        name = '38元迷你币',
+        cd = 86400,
+        pic_url = 'https://webpicture.mini1.cn/20261111/1740593581ff63-75a5-4767-04aa-29635fda89ac.png',
+        action = 31,
+        task_conditions = {
+          {
+            key = 'onlyNewUser',
+            value = '0',
+          },
+          {
+            key = 'priorityLevel',
+            value = '1',
+          },
+          {
+            key = 'frequency',
+            value = '1',
+          },
+        },
+        sort = 2,
+        task_conditions_new = {
+          frequency = '1',
+          onlyNewUser = '0',
+          priorityLevel = 1,
+        },
+        isExtLink = '1',
+        type = '1',
+        action_select = {
+          name = '外链',
+          id = 110204,
+          vParam = '{url = "https://v.douyin.com/TPXGRYsz_-M/?openBrowser=1"}',
+          status = '1',
+          _id = 'DmbYgazuSo06PHvocJKly',
+        },
+        number = 1,
+      },
+      ctrlInfo = {
+        {
+          key = 'start_time',
+          value = '2024-05-28 19:00:00',
+        },
+        {
+          key = 'end_time',
+          value = '2024-05-28 23:59:59',
+        },
+        {
+          key = 'version_min',
+          value = '1.36.0',
+        },
+      },
+      ctrlInfo_new = {
+        start_time = 1798819200000,
+        end_time = 1798905600000,
+        apiids_no = '7,88,24,30,901,58,97,6,5',
+        userPkgs = '229',
       },
     },
     {

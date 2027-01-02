@@ -3,7 +3,7 @@
   "subdir": "visual",
   "file_count": 403,
   "unique_md5": 398,
-  "total_bytes": 13458269,
+  "total_bytes": 13453225,
   "files": {
     "AIsystem": {
       "md5": "e8b3e168e5b5685b",
@@ -986,14 +986,14 @@
       "size": 990
     },
     "Act_PopView": {
-      "md5": "48d75b6a0aabddb0",
+      "md5": "3d79860c7a61ae02",
       "path": "visual/Act_PopView.lua",
-      "size": 13308
+      "size": 14585
     },
     "Act_Sift": {
-      "md5": "21f9ed32fa09af51",
+      "md5": "c4ab75fa0d0e7408",
       "path": "visual/Act_Sift.lua",
-      "size": 6453
+      "size": 6108
     },
     "Act_SummerMenu": {
       "md5": "d0443a2fc66f5ee4",
@@ -1001,14 +1001,14 @@
       "size": 21396
     },
     "Act_Welfare": {
-      "md5": "8720bec2926c7afc",
+      "md5": "52270bb33b01afef",
       "path": "visual/Act_Welfare.lua",
-      "size": 20863
+      "size": 14893
     },
     "ActivityCenter": {
-      "md5": "77aafbfe896d0b4a",
+      "md5": "70ddaaf7c69752dc",
       "path": "visual/ActivityCenter.lua",
-      "size": 24164
+      "size": 24158
     },
     "ActivityCenterTask": {
       "md5": "060fcdd8d9a419ba",
@@ -1381,7 +1381,7 @@
       "size": 153
     },
     "activity": {
-      "md5": "31ac794fbd04605d",
+      "md5": "5ab6c774a4395e77",
       "path": "visual/activity.lua",
       "size": 149637
     },

@@ -7,11 +7,11 @@
             name = '直播福利',
             id = 12,
             icon = 'https://webpicture.mini1.cn/20260131/162352e84d110b-ce1b-aa5a-b3a1-1ae73051ef8e.png',
-            http = 'https://v.douyin.com/3MJYqUX8IwY/?openBrowser=1',
+            http = 'https://v.douyin.com/4fi_Ve2Gftg/?openBrowser=1',
             apiids_no = '7,6,5,58,97',
             isExtLink = '1',
             start_time = 1795253550000,
-            end_time = 1798205400000,
+            end_time = 1798896600000,
             cd = 86400,
           },
           ctrlInfo = {
